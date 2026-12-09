@@ -1,0 +1,16 @@
+{
+  "name": "pi-router-plugin",
+  "version": "1.0.0",
+  "description": "Cache-aware model router for Pi",
+  "main": "plugin.js",
+  "scripts": {
+    "build": "tsc plugin.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

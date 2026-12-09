@@ -1,0 +1,35 @@
+id: copperline-pi-router
+version: 1.0.5
+title: Copperline Pi Router
+components:
+- id: pi-router
+  title: Pi Router
+  kind: worker
+  ports:
+  - id: main
+    kind: http
+  params: {}
+  fidelity: simulated
+- id: cost-dashboard
+  title: Cost Dashboard
+  kind: web_app
+  ports:
+  - id: main
+    kind: http
+  params: {}
+  fidelity: simulated
+- id: pi-router-repo
+  title: Pi Router Repository
+  kind: repo
+  ports: []
+  params: {}
+  fidelity: simulated
+connectors:
+- id: c1
+  kind: network
+  from:
+    component_id: pi-router
+    port_id: main
+  to:
+    component_id: cost-dashboard
+    port_id: main

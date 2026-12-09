@@ -1,0 +1,71 @@
+id: slow-test-suite
+version: 1.0.0
+title: The Slow Test Suite
+world:
+  id: software/copperline-pi-router
+  version: 1.0.2
+summary: Four repeated step-ups to Gemini Pro raise task cost fourfold while a slow
+  test suite still makes progress.
+duration_virtual_ms: 1800000
+seed_policy:
+  fixed: 42
+personas: []
+ai_modes:
+- evidence_cited
+split: sealed
+licence: CC-BY-4.0
+brief:
+  template: ticket
+  template_version: 1.0.0
+  fields:
+    title: The Slow Test Suite
+    body: On task TRP2-run-07 the cost dashboard shows four consecutive calls at ~$0.0120,
+      up from ~$0.0031. The engineer says the task cost four times its estimate. /route
+      shows four identical step-ups from groq-llama-3.1-8b-instant to gemini-2.5-pro,
+      all allowed by engine_recommendation_allowed, and no step-back. Every trace
+      record shows turns_without_progress=3 in engine_inputs.
+evidence:
+- id: ev-dashboard-spike
+  component_id: cost-dashboard
+  kind: dashboard
+  title: Task cost spike
+  available_from:
+    AtTime:
+      t_virtual_ms: 1407000
+- id: ev-route-history
+  component_id: pi-router
+  kind: log
+  title: Route history
+  available_from:
+    AtTime:
+      t_virtual_ms: 1467000
+- id: ev-traces
+  component_id: traces-store
+  kind: log
+  title: Decision traces
+  available_from:
+    AtTime:
+      t_virtual_ms: 1527000
+- id: ev-rule-tests
+  component_id: pi-router
+  kind: log
+  title: RuleEngine regression test
+  available_from:
+    AtTime:
+      t_virtual_ms: 1587000
+- id: ev-known-gaps
+  component_id: pi-router
+  kind: log
+  title: KNOWN_GAPS.md
+  available_from:
+    AtTime:
+      t_virtual_ms: 1647000
+- id: ev-provider-costs
+  component_id: gemini-provider
+  kind: log
+  title: Provider cost reconciliation
+  available_from:
+    AtTime:
+      t_virtual_ms: 1707000
+beats: []
+actions: []

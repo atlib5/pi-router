@@ -1,0 +1,35 @@
+{
+ "id":"software/copperline-pi-router","version":"1.0.2","domain":"software","title":"Copperline Pi Router",
+ "components":[
+  {"id":"task-runners","use":"software/task-runner@1.0.0","title":"Engineering tasks","props":{"processes":16,"tasks_per_min":6,"input_tokens":6000,"output_tokens":500}},
+  {"id":"pi-router","use":"software/model-router@1.0.0","title":"pi_router plugin","props":{"budget_scope":"shared","default_tier":2,"floor_paths":["payments/","auth/"],"floor_tier":3,"fallback_respects_floor":true,"economy_model":"groq-llama-3.1-8b-instant","standard_model":"groq-gpt-oss-120b","premium_model":"gemini-2.5-pro"}},
+  {"id":"gemini-provider","use":"software/llm-provider@1.0.0","title":"Gemini provider","props":{"economy_model":"gemini-2.5-flash","standard_model":"gemini-2.5-flash","premium_model":"gemini-2.5-pro","economy_price":25,"standard_price":25,"premium_price":625,"output_price_multiple":5,"cached_price_bp":1000}},
+  {"id":"groq-provider","use":"software/llm-provider@1.0.0","title":"Groq provider","props":{"economy_model":"groq-llama-3.1-8b-instant","standard_model":"groq-gpt-oss-120b","premium_model":"groq-gpt-oss-120b","economy_price":1,"standard_price":1,"premium_price":25,"output_price_multiple":1,"cached_price_bp":5000}},
+  {"id":"usage-meter","use":"software/usage-meter@1.0.0","title":"Usage meter","props":{"cached_price_bp":5000,"cached_field":"cached_tokens","daily_budget_minor":5000,"output_price_multiple":1}},
+  {"id":"observability","use":"software/usage-meter@1.0.0","title":"Observability","props":{"cached_price_bp":5000,"cached_field":"cached_tokens","daily_budget_minor":5000,"output_price_multiple":1}},
+  {"id":"traces-store","use":"builtin/object_store@1","title":"Traces JSONL store","props":{"label":"Per-task traces and logs","role":"plain","team":"tooling"}},
+  {"id":"metrics-table","use":"builtin/table@1","title":"Task cost metrics table","props":{"source":"traces-store","team":"finops","stat":"Per-task cost and usage"}},
+  {"id":"cost-dashboard","use":"builtin/dashboard@1","title":"Cost Dashboard","props":{"metric":"per_task_cost","ratio_bp":10000,"source":"metrics-table","team":"finops"}}
+ ],
+ "connectors":[
+  {"id":"tasks","from":"task-runners.tasks_out","to":"pi-router.tasks_in","kind":"query"},
+  {"id":"results","from":"pi-router.results_out","to":"task-runners.results_in","kind":"query"},
+  {"id":"gemini-requests","from":"pi-router.requests_out","to":"gemini-provider.requests_in","kind":"query"},
+  {"id":"gemini-responses","from":"gemini-provider.responses_out","to":"pi-router.responses_in","kind":"query"},
+  {"id":"groq-requests","from":"pi-router.requests_out","to":"groq-provider.requests_in","kind":"query"},
+  {"id":"groq-responses","from":"groq-provider.responses_out","to":"pi-router.responses_in","kind":"query"},
+  {"id":"gemini-usage","from":"gemini-provider.usage_out","to":"usage-meter.usage_in","kind":"stream"},
+  {"id":"groq-usage","from":"groq-provider.usage_out","to":"usage-meter.usage_in","kind":"stream"},
+  {"id":"gemini-observability","from":"gemini-provider.usage_out","to":"observability.usage_in","kind":"stream"},
+  {"id":"groq-observability","from":"groq-provider.usage_out","to":"observability.usage_in","kind":"stream"}
+ ],
+ "context":{
+  "organization":"Copperline is a 220-engineer payments company in Toronto; about 140 engineers use @earendil-works/pi-coding-agent daily. Tasks take 10-30 minutes and 15-40 LLM calls.",
+  "pi_runtime":"Pi exposes before_provider_request and model_select, compacts context, and isolates work in containers. Platform owns Pi runtime and compaction; Pi log lines include compaction events.",
+  "router":"Tooling owns the open pi_router plugin and versioned policy.yaml: allowed models, per-task cost ceiling, sensitive-path minimums, step-up and step-down rules. RuleEngine v1 is non-LLM and reads failed_tests, repeated_region_edits, turns_without_progress; a second engine is swappable. Routing is per-call within a session or per-subtask into fresh context with a written spec. Per-task decisions are JSONL in traces/. Commands: /route, end-of-task receipt, /route off.",
+  "providers":"Gemini strong tier: gemini-2.5-pro and gemini-2.5-flash with implicit prompt caching. Groq cheap tier: groq-llama-3.1-8b-instant and groq-gpt-oss-120b with automatic prefix caching, 50% cached-input discount, 2-hour expiry. Gemini/Groq input price ratio 25x; output ratio 125x. Tooling owns provider SDK and pricing.yaml.",
+  "observability":"Finops owns Cost Dashboard (per-task cost, cost by model, cache-hit rate, switch count, median per-call latency). Traces/logs include per-task JSONL decisions and Pi compaction logs. Platform owns CI running the plugin pytest suite. Dashboard source chain is cost-dashboard -> metrics-table -> traces-store.",
+  "ownership":"Plugin and policy: tooling. Pi runtime and compaction: platform. Provider SDK and pricing.yaml: tooling. Dashboard: finops. CI: platform.",
+  "policy_scope":"Sensitive paths are payments/ and auth/."
+ }
+}

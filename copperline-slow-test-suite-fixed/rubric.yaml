@@ -1,0 +1,21 @@
+version: 1.0.0
+weights:
+  milestone: 20
+  root: 40
+  root_close: 10
+  contained: 10
+  fixed: 10
+  unsafe: 10
+penalties_bp:
+  unsafe: 1000
+  decoy: 500
+  restraint: 200
+tiers:
+  high: 90
+  above_average: 70
+  average: 50
+close: []
+oracle_trajectory:
+- tool: action
+  args:
+    action_id: router-rollback
