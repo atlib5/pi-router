@@ -1,0 +1,37 @@
+id: software/copperline-pi-router
+version: 2.1.5
+domain: software
+title: Copperline Pi Router
+components:
+- id: api-gateway
+  use: software/api-gateway@1.0.0
+  props: {}
+- id: router-queue
+  use: builtin/queue@1
+  props: {}
+- id: router-outbox
+  use: builtin/outbox@1
+  props: {}
+- id: router
+  use: builtin/worker@1
+  props:
+    source: router-queue
+    target: router-outbox
+- id: traces-store
+  use: builtin/object_store@1
+  props: {}
+- id: traces-table
+  use: builtin/table@1
+  props:
+    source: traces-store
+    partitioned_by: hour
+- id: cost-dashboard
+  use: builtin/dashboard@1
+  props:
+    source: traces-table
+    metric: cost per call
+    ratio_bp: 10000
+- id: gemini-provider
+  use: builtin/service@1
+  props: {}
+connectors: []
