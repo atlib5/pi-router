@@ -1,42 +1,33 @@
 version: "1.0.0"
-
 allowed_models:
-  - gemini-2.5-flash
-  - gemini-2.5-pro
-  - groq-llama-3.1-8b-instant
-  - groq-gpt-oss-120b
+  - gemini-3.8-flash
+  - gemini-3.5-flash-lite
+  - openai/gpt-oss-20b
+  - openai/gpt-oss-120b
 
 tiers:
   strong:
-    models: ["gemini-2.5-pro"]
+    models: ["gemini-3.8-flash"]
     min_effort: "high"
   mid:
-    models: ["gemini-2.5-flash"]
+    models: ["gemini-3.5-flash-lite"]
     min_effort: "medium"
   cheap:
-    models: ["groq-llama-3.1-8b-instant", "groq-gpt-oss-120b"]
+    models: ["openai/gpt-oss-20b", "openai/gpt-oss-120b"]
     min_effort: "low"
 
 cost_ceiling_per_task_usd: 2.00
 latency_target_seconds: 120
-
 sensitive_paths:
   - "payments/"
   - "auth/"
-
 minimum_tier_for_sensitive: "strong"
-
 step_up:
   on_failed_test: true
   on_repeated_region_edit: true
   on_turns_without_progress: 3
-
 step_down:
   after_consecutive_successes: 2
-
 no_switch:
-  # Economic rule (primary): refuse to switch when this call would be more
-  # expensive AND the break-even horizon exceeds this many calls.
   max_break_even_calls: 5
-  # Heuristic fallback used only when the caller passes no estimate.
   warm_cache_prefix_heuristic_tokens: 30000

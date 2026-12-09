@@ -6,9 +6,9 @@ from pi_router.tracing.logger import write_decision
 
 # Kept in sync with policy.yaml by a test (see test_session_router.py).
 TIER_TO_PROVIDER_MODEL = {
-    "strong": ("gemini", "gemini-2.5-pro"),
-    "mid":    ("gemini", "gemini-2.5-flash"),
-    "cheap":  ("groq",   "groq-llama-3.1-8b-instant"),
+    "strong": ("gemini", "gemini-3.8-flash"),
+    "mid":    ("gemini", "gemini-3.5-flash-lite"),
+    "cheap":  ("groq",   "openai/gpt-oss-20b"),
 }
 
 def tier_of(provider: str, model: str) -> str | None:
