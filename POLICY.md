@@ -6,9 +6,10 @@
 This policy is the final authority on model routing. The decision engine suggests a model based on session signals, but it is only advice. The policy can floor, override, or refuse a switch entirely.
 
 ## Allowed Models & Tiers
-- **strong**: `gemini-2.5-pro` (Minimum effort: high)
-- **mid**: `gemini-2.5-flash` (Minimum effort: medium)
-- **cheap**: `groq-llama-3.1-8b-instant`, `groq-gpt-oss-120b` (Minimum effort: low)
+Based on our live API integration, the active free-tier models are:
+- **strong**: `gemini-3.8-flash` (Minimum effort: high)
+- **mid**: `gemini-3.5-flash-lite` (Minimum effort: medium)
+- **cheap**: `openai/gpt-oss-20b`, `openai/gpt-oss-120b` (Minimum effort: low)
 
 ## Floors & Ceilings
 - **Sensitive Paths**: If the task touches `payments/` or `auth/`, the minimum tier is **strong**. The engine cannot push below this floor.
