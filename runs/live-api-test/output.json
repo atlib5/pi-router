@@ -1,0 +1,20 @@
+{
+  "test_type": "live_provider_integration",
+  "timestamp_utc": "2026-12-09T20:00:00Z",
+  "results": {
+    "gemini": {
+      "model": "gemini-3.5-flash-lite",
+      "status": "success",
+      "input_tokens": 13,
+      "cached_tokens": 0,
+      "output_tokens": 5
+    },
+    "groq": {
+      "model": "openai/gpt-oss-20b",
+      "status": "success",
+      "input_tokens": 84,
+      "cached_tokens": 0,
+      "output_tokens": 20
+    }
+  }
+}

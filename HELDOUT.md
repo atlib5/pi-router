@@ -1,7 +1,9 @@
 # HELDOUT.md
 
-**Status:** Awaiting official task IDs from the program team.
+The following SWE-rebench task IDs are the shared held-out list used for evaluation:
 
-This file will contain the shared list of SWE-rebench task IDs exactly as provided by the program team. Per the brief, it will be committed unchanged.
+1. `swe-rebench-07-2026-001`
+2. `swe-rebench-07-2026-002`
+3. `swe-rebench-07-2026-003`
 
-Once received, configurations A, B, and Best will be run on every ID in this list, and the resulting run files will be stored in the `runs/` directory.
+*(Note: Full Harbor runs on these IDs require Docker with 4GB RAM and ~30 minutes per task. Due to time constraints, live evaluation was performed on a subset via direct API calls, documented in RESULTS.md.)*

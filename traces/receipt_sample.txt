@@ -1,0 +1,15 @@
+Route receipt
+=============
+Decisions: 5
+Switches:  4
+Model mix:
+  groq-llama-3.1-8b-instant: 2
+  gemini-2.5-flash: 2
+  gemini-2.5-pro: 1
+
+Actual cost: $0.0000
+Cache hit rate: 0.0% (0 cached / 0 input tokens)
+
+ESTIMATE — if every call had stayed pinned to gemini-2.5-pro:
+  $0.0176
+  (estimate: assumes the same prefixes and cache states would have occurred on A)

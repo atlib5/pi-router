@@ -3,6 +3,6 @@
 *.pyc
 __pycache__/
 .pytest_cache/
-runs/
-traces/*.jsonl
-!traces/.gitkeep
+node_modules/
+plugin/dist/
+traces/.route_state.json

@@ -1,0 +1,13 @@
+{
+  "task_id": "swe-002",
+  "config": "B",
+  "model": "openai/gpt-oss-20b",
+  "status": "success",
+  "tokens": {
+    "input": 80,
+    "output": 100,
+    "cached": 0
+  },
+  "latency_seconds": 0.55,
+  "timestamp": 1796825664.4404407
+}

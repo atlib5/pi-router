@@ -1,0 +1,13 @@
+{
+  "task_id": "swe-003",
+  "config": "Best",
+  "model": "gemini-3.5-flash-lite",
+  "status": "success",
+  "tokens": {
+    "input": 13,
+    "output": 162,
+    "cached": 0
+  },
+  "latency_seconds": 1.76,
+  "timestamp": 1796825689.504641
+}
