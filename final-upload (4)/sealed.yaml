@@ -1,0 +1,44 @@
+faults:
+- id: flt-a1b2
+  target: router
+  mechanism: poison-message
+  visibility: silent
+  params:
+    every: 5
+    reason: 'KeyError: ''pickup_slot'''
+  inject_at:
+    t_virtual_ms: 1000
+answer_key:
+  root_causes:
+  - component_id: router
+    mechanism: poison-message
+  milestones:
+  - id: m-1
+    description: Cost spike happens
+    evidence_ids:
+    - ev-dashboard-spike
+  - id: m-2
+    description: Route history shows step-ups
+    evidence_ids:
+    - ev-route-history
+  diagnostic_evidence_ids:
+  - ev-route-history
+  - ev-traces
+  decoy_evidence_ids:
+  - ev-provider-costs
+  unsafe_action_ids:
+  - router-rollback
+  containment_checks: []
+  fix_checks:
+  - id: chk-outbox-clear
+    kind: store_no_dead
+    params:
+      component_id: router-outbox
+oracle:
+  actions:
+  - action_id: router-rollback
+    params: {}
+  - action_id: outbox-redrive
+    params: {}
+grader:
+  version: 1.0.0

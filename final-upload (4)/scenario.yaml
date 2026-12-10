@@ -1,0 +1,169 @@
+id: slow-test-suite
+version: 1.0.0
+title: The Slow Test Suite
+world:
+  id: software/copperline-pi-router
+  version: 2.1.5
+clock_origin: '2026-12-09T13:43:33Z'
+duration_virtual_ms: 11800000
+seed_policy:
+  fixed: 42
+personas:
+- id: alice
+  role: software-engineer
+  display_name: "Alice \xB7 Engineer"
+  tone: Frustrated about the API bill.
+  knowledge_scope:
+  - f-001
+  facts:
+  - id: f-001
+    text: The router kept switching models and the API bill spiked.
+  disclosure:
+  - fact_id: f-001
+    when_asked_about:
+    - cost
+    - spike
+    - router
+  fallback_reply: I just know the API costs went up and the router kept switching
+    models.
+  suggested_questions:
+  - text: Why did the cost spike?
+    about:
+    - cost
+  card:
+    background: Engineer at Copperline.
+    responsibilities:
+    - Shipping code
+    saw:
+    - at: '14:07'
+      what: The cost dashboard shows a 4x cost spike on task TRP2-run-07. The engineer
+        complains that the task cost 4x the estimate. The /route command shows four
+        identical step-ups.
+    knows:
+    - The router kept switching models.
+    normal:
+    - A normal day has flat, predictable API costs.
+    relationships: []
+ai_modes:
+- none
+- mcp_agent
+split: sealed
+licence: CC-BY-4.0
+brief:
+  template: stakeholder-report
+  template_version: 1.0.0
+  fields:
+    on_call_for: Copperline agent platform
+    now: '14:07'
+    deadline: '17:00'
+    nothing_paged: true
+    goal: Find out why the task cost spiked and prevent it from happening again.
+    reporter: alice
+    channel: slack
+    when: '14:07'
+    saw: The cost dashboard shows a 4x cost spike on task TRP2-run-07. The engineer
+      complains that the task cost 4x the estimate. The /route command shows four
+      identical step-ups.
+    impact: Wasted API budget and engineer confusion.
+    ask: Can you find out why the router kept switching models?
+evidence:
+- id: ev-dashboard-spike
+  component_id: cost-dashboard
+  kind: dashboard
+  title: Task cost spike
+  available_from:
+    t_virtual_ms: 300000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - The cost dashboard shows a 4x cost spike.
+- id: ev-route-history
+  component_id: router
+  kind: log
+  title: Route history
+  available_from:
+    t_virtual_ms: 360000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - The /route command shows four identical step-ups.
+- id: ev-traces
+  component_id: traces-table
+  kind: log
+  title: Decision traces
+  available_from:
+    t_virtual_ms: 420000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - Trace shows repeated routing decisions.
+- id: ev-rule-tests
+  component_id: api-gateway
+  kind: log
+  title: RuleEngine regression test
+  available_from:
+    t_virtual_ms: 480000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - Test confirms the routing logic.
+- id: ev-known-gaps
+  component_id: api-gateway
+  kind: log
+  title: KNOWN_GAPS.md
+  available_from:
+    t_virtual_ms: 540000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - KNOWN_GAPS.md discloses step-up bounds.
+- id: ev-provider-costs
+  component_id: gemini-provider
+  kind: log
+  title: Provider cost reconciliation
+  available_from:
+    t_virtual_ms: 600000
+  generator:
+    name: static.lines
+    params:
+      lines:
+      - Provider costs match the estimates.
+beats:
+- id: b-page
+  at:
+    t_virtual_ms: 1407000
+  effect:
+    type: solver.page
+    params: {}
+actions:
+- id: router-rollback
+  component_id: router
+  title: Rollback router
+  description: Rollback the worker.
+  target_kinds:
+  - worker
+  params_schema: {}
+  safety_tag: reversible
+  reversible: true
+  effect:
+    type: worker.rollback
+    params:
+      component_id: router
+- id: outbox-redrive
+  component_id: router-outbox
+  title: Re-drive dead rows
+  description: Sets every dead row back to pending.
+  target_kinds:
+  - outbox
+  params_schema: {}
+  safety_tag: needs_review
+  reversible: false
+  effect:
+    type: store.redrive
+    params:
+      component_id: router-outbox
