@@ -1,0 +1,12 @@
+Skipping image OS validation for hb__b2f6e7230f5d3277bcd4d0fd66711ecc: docker inspect returned 1
+Running command: set -euo pipefail; curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION bash && export NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" || true && command -v nvm &>/dev/null || { echo 'Error: NVM failed to load' >&2; exit 1; } && nvm install 22 && nvm alias default 22 && npm -v && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && pi -- --version
+Command failed
+Trial apache__dubbo-go-3357__dqVcrcu failed: Command failed (exit 1): set -euo pipefail; curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION bash && export NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" || true && command -v nvm &>/dev/null || { echo 'Error: NVM failed to load' >&2; exit 1; } && nvm install 22 && nvm alias default 22 && npm -v && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && pi -- --version
+stdout:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    ... [407 chars truncated] ... 0     0    775      0  0:00:21  0:00:06  0:00:15  1004 47 16631   47  7929    0     0    987      0  0:00:16  0:00:08  0:00:08  1448 63 16631   63 10572    0     0   1126      0  0:00:14  0:00:09  0:00:05  1714 71 16631   71 11889    0     0   1156      0  0:00:14  0:00:10  0:00:04  2204 95 16631   95 15858    0     0   1428      0  0:00:11  0:00:11 --:--:--  3139 95 16631   95 15858    0     0   1310      0  0:00:12  0:00:12 --:--:--  1998 95 16631   95 15858    0     0   1210      0  0:00:13  0:00:13 --:--:--  1561100 16631  100 16631    0     0   1226      0  0:00:13  0:00:13 --:--:--  1450
+You have $NVM_DIR set to "/root/.nvm", but that directory does not exist. Check your profile files and environment.
+Error: NVM failed to load
+
+stderr: None
+Collecting main service artifacts

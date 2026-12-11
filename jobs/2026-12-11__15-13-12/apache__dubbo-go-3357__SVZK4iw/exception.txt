@@ -1,0 +1,52 @@
+Traceback (most recent call last):
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/trial/trial.py", line 614, in run
+    await self._prepare()
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent()
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/trial/trial.py", line 1931, in _setup_agent
+    await asyncio.wait_for(
+    ...<2 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1196, in setup
+    await self.install(environment)
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/agents/installed/pi.py", line 273, in install
+    await self.exec_as_agent(
+    ...<8 lines>...
+    )
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1126, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ikram-alkadir/.cache/uv/archive-v0/jv_rusC_bknwbaZO/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1093, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 1): set -euo pipefail; curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | env -u NODE_VERSION bash && export NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" || true && command -v nvm &>/dev/null || { echo 'Error: NVM failed to load' >&2; exit 1; } && nvm install 22 && nvm alias default 22 && npm -v && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && pi --version
+stdout:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    ... [1049 chars truncated] ... orkspace/.config/nvm'
+=> Cloning into '/workspace/.config/nvm'...
+* (HEAD detached at FETCH_HEAD)
+  master
+=> Compressing and cleaning up git repository
+
+=> Profile not found. Tried ~/.bashrc, ~/.bash_profile, ~/.zprofile, ~/.zshrc, and ~/.profile.
+=> Create one of them and run this script again
+   OR
+=> Append the following lines to the correct file yourself:
+
+export NVM_DIR="$HOME/.config/nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+
+=> Close and reopen your terminal to start using nvm or run the following to use it now:
+
+export NVM_DIR="$HOME/.config/nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+bash: line 1: /workspace/.nvm/nvm.sh: No such file or directory
+Error: NVM failed to load
+
+stderr: None

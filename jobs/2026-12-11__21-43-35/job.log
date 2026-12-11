@@ -1,0 +1,19 @@
+Inference credentials: 1 mappings across 1 trials
+pi / gemini (1 trials): GOOGLE_API_KEY → GOOGLE_API_KEY; base URL=https://generativelanguage.googleapis.com (best guess; not injected); API format=google_generate_content (agent_default)
+Skipping image OS validation for hb__b2f6e7230f5d3277bcd4d0fd66711ecc: docker inspect returned 1
+Running command: set -euo pipefail; NODE_V=22.24.0 && ARCH=$(uname -m | sed "s/x86_64/x64/;s/aarch64/arm64/") && for i in 1 2 3; do curl -fsSL "https://nodejs.org/dist/v$NODE_V/node-v$NODE_V-linux-$ARCH.tar.xz" -o /tmp/node.tar.xz && break || sleep 5; done && mkdir -p "$HOME/.nvm" && tar -xJf /tmp/node.tar.xz -C "$HOME/.nvm" --strip-components=1 && printf 'export PATH="$HOME/.nvm/bin:$PATH"\n' > "$HOME/.nvm/nvm.sh" && . "$HOME/.nvm/nvm.sh" && node -v && npm -v && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && command -v pi
+Command outputs captured
+Running command: pi_instruction_9a133589ca4e497aaae2a99eb6390da9="$PI_INSTRUCTION_9A133589CA4E497AAAE2A99EB6390DA9"; unset PI_INSTRUCTION_9A133589CA4E497AAAE2A99EB6390DA9; . ~/.nvm/nvm.sh; mkdir -p /logs/agent/pi/sessions && { status=$(exec 3>&1; { printf "%s" "$pi_instruction_9a133589ca4e497aaae2a99eb6390da9" | pi --print --mode json --session-dir /logs/agent/pi/sessions --provider gemini --model gemini-3.5-flash-lite 3>&- 2>&1; echo "$?" >&3; } | node -e 'const fs = require("node:fs");
+const lines = require("node:readline").createInterface({
+    input: process.stdin, crlfDelay: Infinity,
+});
+lines.on("line", line => {
+    let type;
+    try { type = JSON.parse(line)?.type; } catch { /* plain-text diagnostic */ }
+    if (type !== "message_update" && type !== "tool_execution_update") {
+        fs.writeFileSync(1, line + "\n");
+    }
+});' 3>&- > /logs/agent/pi.txt) || status=$?; if [ "$status" != 0 ]; then tail -c 8192 /logs/agent/pi.txt >&2; exit "${status:-1}"; fi; }
+Command failed
+Collecting main service artifacts
+Not retrying trial because an error is excluded by the retry policy

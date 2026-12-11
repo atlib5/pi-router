@@ -1,0 +1,611 @@
+Updated 3 paths from 8f9748f9
+{"Time":"2026-12-11T08:38:58.027127921Z","Action":"start","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info"}
+{"Time":"2026-12-11T08:38:58.040257886Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddService"}
+{"Time":"2026-12-11T08:38:58.040398637Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddService","Output":"=== RUN   TestMetadataInfoAddService\n"}
+{"Time":"2026-12-11T08:38:58.040567818Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddService","Output":"--- PASS: TestMetadataInfoAddService (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.040631769Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddService","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.040648402Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceWithClonedURL"}
+{"Time":"2026-12-11T08:38:58.040658734Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceWithClonedURL","Output":"=== RUN   TestMetadataInfoRemoveServiceWithClonedURL\n"}
+{"Time":"2026-12-11T08:38:58.040907089Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceWithClonedURL","Output":"--- PASS: TestMetadataInfoRemoveServiceWithClonedURL (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.040953112Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceWithClonedURL","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.040969202Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService"}
+{"Time":"2026-12-11T08:38:58.040980058Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService","Output":"=== RUN   TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService\n"}
+{"Time":"2026-12-11T08:38:58.041184533Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService","Output":"--- PASS: TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.041215888Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.041229883Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestHessian"}
+{"Time":"2026-12-11T08:38:58.041240143Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestHessian","Output":"=== RUN   TestHessian\n"}
+{"Time":"2026-12-11T08:38:58.041926887Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestHessian","Output":"--- PASS: TestHessian (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.04197843Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestHessian","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.041990862Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddSubscribeURL"}
+{"Time":"2026-12-11T08:38:58.042003214Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddSubscribeURL","Output":"=== RUN   TestMetadataInfoAddSubscribeURL\n"}
+{"Time":"2026-12-11T08:38:58.042146123Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddSubscribeURL","Output":"--- PASS: TestMetadataInfoAddSubscribeURL (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.04216878Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoAddSubscribeURL","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.042178898Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveSubscribeURLWithClonedURL"}
+{"Time":"2026-12-11T08:38:58.042187957Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveSubscribeURLWithClonedURL","Output":"=== RUN   TestMetadataInfoRemoveSubscribeURLWithClonedURL\n"}
+{"Time":"2026-12-11T08:38:58.042518581Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveSubscribeURLWithClonedURL","Output":"--- PASS: TestMetadataInfoRemoveSubscribeURLWithClonedURL (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.04254643Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestMetadataInfoRemoveSubscribeURLWithClonedURL","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.0425574Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfo"}
+{"Time":"2026-12-11T08:38:58.042566415Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfo","Output":"=== RUN   TestNewMetadataInfo\n"}
+{"Time":"2026-12-11T08:38:58.042587721Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfo","Output":"--- PASS: TestNewMetadataInfo (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.042604129Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfo","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.042624528Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfoWithParams"}
+{"Time":"2026-12-11T08:38:58.042642011Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfoWithParams","Output":"=== RUN   TestNewMetadataInfoWithParams\n"}
+{"Time":"2026-12-11T08:38:58.042821924Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfoWithParams","Output":"--- PASS: TestNewMetadataInfoWithParams (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.042898806Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewMetadataInfoWithParams","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.042927271Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewServiceInfoWithURL"}
+{"Time":"2026-12-11T08:38:58.042949202Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewServiceInfoWithURL","Output":"=== RUN   TestNewServiceInfoWithURL\n"}
+{"Time":"2026-12-11T08:38:58.043065782Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewServiceInfoWithURL","Output":"--- PASS: TestNewServiceInfoWithURL (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.043093032Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestNewServiceInfoWithURL","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.043103266Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMethods"}
+{"Time":"2026-12-11T08:38:58.043112693Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMethods","Output":"=== RUN   TestServiceInfoGetMethods\n"}
+{"Time":"2026-12-11T08:38:58.043204598Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMethods","Output":"--- PASS: TestServiceInfoGetMethods (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.043235256Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMethods","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.043245307Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParams"}
+{"Time":"2026-12-11T08:38:58.043254996Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParams","Output":"=== RUN   TestServiceInfoGetParams\n"}
+{"Time":"2026-12-11T08:38:58.043536138Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParams","Output":"--- PASS: TestServiceInfoGetParams (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.043574173Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParams","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.043587281Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParamsIncludesEnvironment"}
+{"Time":"2026-12-11T08:38:58.043600749Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParamsIncludesEnvironment","Output":"=== RUN   TestServiceInfoGetParamsIncludesEnvironment\n"}
+{"Time":"2026-12-11T08:38:58.043628749Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParamsIncludesEnvironment","Output":"--- PASS: TestServiceInfoGetParamsIncludesEnvironment (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.043655472Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetParamsIncludesEnvironment","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.04367474Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMatchKey"}
+{"Time":"2026-12-11T08:38:58.043695458Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMatchKey","Output":"=== RUN   TestServiceInfoGetMatchKey\n"}
+{"Time":"2026-12-11T08:38:58.043748245Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMatchKey","Output":"--- PASS: TestServiceInfoGetMatchKey (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.043791Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoGetMatchKey","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.043813491Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoJavaClassName"}
+{"Time":"2026-12-11T08:38:58.043836917Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoJavaClassName","Output":"=== RUN   TestServiceInfoJavaClassName\n"}
+{"Time":"2026-12-11T08:38:58.043959955Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoJavaClassName","Output":"--- PASS: TestServiceInfoJavaClassName (0.00s)\n"}
+{"Time":"2026-12-11T08:38:58.044000085Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Test":"TestServiceInfoJavaClassName","Elapsed":0}
+{"Time":"2026-12-11T08:38:58.044023652Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Output":"PASS\n"}
+{"Time":"2026-12-11T08:38:58.044364607Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Output":"ok  \tdubbo.apache.org/dubbo-go/v3/metadata/info\t0.017s\n"}
+{"Time":"2026-12-11T08:38:58.044415132Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata/info","Elapsed":0.017}
+{"Time":"2026-12-11T08:42:33.719192251Z","Action":"start","Package":"dubbo.apache.org/dubbo-go/v3/metadata"}
+{"Time":"2026-12-11T08:42:33.759531767Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport"}
+{"Time":"2026-12-11T08:42:33.759583336Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport","Output":"=== RUN   TestGetMetadataFromMetadataReport\n"}
+{"Time":"2026-12-11T08:42:33.759663567Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/no_report_instance"}
+{"Time":"2026-12-11T08:42:33.759677261Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/no_report_instance","Output":"=== RUN   TestGetMetadataFromMetadataReport/no_report_instance\n"}
+{"Time":"2026-12-11T08:42:33.759698572Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/normal"}
+{"Time":"2026-12-11T08:42:33.759709041Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/normal","Output":"=== RUN   TestGetMetadataFromMetadataReport/normal\n"}
+{"Time":"2026-12-11T08:42:33.76012948Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/error"}
+{"Time":"2026-12-11T08:42:33.760163109Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/error","Output":"=== RUN   TestGetMetadataFromMetadataReport/error\n"}
+{"Time":"2026-12-11T08:42:33.760503267Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport","Output":"--- PASS: TestGetMetadataFromMetadataReport (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.760543744Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/no_report_instance","Output":"    --- PASS: TestGetMetadataFromMetadataReport/no_report_instance (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.760562843Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/no_report_instance","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.760577934Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/normal","Output":"    --- PASS: TestGetMetadataFromMetadataReport/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.760598934Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.760609727Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/error","Output":"    --- PASS: TestGetMetadataFromMetadataReport/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.760621934Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.760631714Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromMetadataReport","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76064037Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc"}
+{"Time":"2026-12-11T08:42:33.760651047Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc","Output":"=== RUN   TestGetMetadataFromRpc\n"}
+{"Time":"2026-12-11T08:42:33.760672136Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/normal"}
+{"Time":"2026-12-11T08:42:33.760682703Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/normal","Output":"=== RUN   TestGetMetadataFromRpc/normal\n"}
+{"Time":"2026-12-11T08:42:33.761286753Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/refer_error"}
+{"Time":"2026-12-11T08:42:33.761357798Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/refer_error","Output":"=== RUN   TestGetMetadataFromRpc/refer_error\n"}
+{"Time":"2026-12-11T08:42:33.761770262Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout"}
+{"Time":"2026-12-11T08:42:33.761803587Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"=== RUN   TestGetMetadataFromRpc/invoke_timeout\n"}
+{"Time":"2026-12-11T08:42:33.762496232Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"2026-12-11T08:42:33.762Z\t\u001b[31mERROR\u001b[0m\tmetadata/client.go:159\t[Metadata] RPC call failed to :, err=timeout error\n"}
+{"Time":"2026-12-11T08:42:33.762542377Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"dubbo.apache.org/dubbo-go/v3/metadata.(*remoteMetadataServiceV1).getMetadataInfo\n"}
+{"Time":"2026-12-11T08:42:33.762557902Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"\t/dubbo-go/metadata/client.go:159\n"}
+{"Time":"2026-12-11T08:42:33.762569441Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"dubbo.apache.org/dubbo-go/v3/metadata.GetMetadataFromRpc\n"}
+{"Time":"2026-12-11T08:42:33.762580788Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"\t/dubbo-go/metadata/client.go:70\n"}
+{"Time":"2026-12-11T08:42:33.762592581Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"dubbo.apache.org/dubbo-go/v3/metadata.TestGetMetadataFromRpc.func4\n"}
+{"Time":"2026-12-11T08:42:33.762614312Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"\t/dubbo-go/metadata/client_test.go:120\n"}
+{"Time":"2026-12-11T08:42:33.762637283Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"testing.tRunner\n"}
+{"Time":"2026-12-11T08:42:33.76266251Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"\t/usr/local/go/src/testing/testing.go:2036\n"}
+{"Time":"2026-12-11T08:42:33.762709045Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc","Output":"--- PASS: TestGetMetadataFromRpc (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.762743828Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/normal","Output":"    --- PASS: TestGetMetadataFromRpc/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.762774067Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.762804492Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/refer_error","Output":"    --- PASS: TestGetMetadataFromRpc/refer_error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.762833867Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/refer_error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.762863833Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Output":"    --- PASS: TestGetMetadataFromRpc/invoke_timeout (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.762906893Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc/invoke_timeout","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.762931736Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataFromRpc","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76295284Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL"}
+{"Time":"2026-12-11T08:42:33.762976071Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL","Output":"=== RUN   Test_buildMetadataServiceURL\n"}
+{"Time":"2026-12-11T08:42:33.763002184Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/normal"}
+{"Time":"2026-12-11T08:42:33.763035195Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/normal","Output":"=== RUN   Test_buildMetadataServiceURL/normal\n"}
+{"Time":"2026-12-11T08:42:33.763086785Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/no_protocol"}
+{"Time":"2026-12-11T08:42:33.763115089Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/no_protocol","Output":"=== RUN   Test_buildMetadataServiceURL/no_protocol\n"}
+{"Time":"2026-12-11T08:42:33.763187164Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL","Output":"--- PASS: Test_buildMetadataServiceURL (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.763217715Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/normal","Output":"    --- PASS: Test_buildMetadataServiceURL/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.763237363Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.763259635Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/no_protocol","Output":"    --- PASS: Test_buildMetadataServiceURL/no_protocol (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.763319699Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL/no_protocol","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.763354162Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_buildMetadataServiceURL","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.763377098Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams"}
+{"Time":"2026-12-11T08:42:33.763405837Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams","Output":"=== RUN   Test_getMetadataServiceUrlParams\n"}
+{"Time":"2026-12-11T08:42:33.763451823Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/normal"}
+{"Time":"2026-12-11T08:42:33.763483106Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/normal","Output":"=== RUN   Test_getMetadataServiceUrlParams/normal\n"}
+{"Time":"2026-12-11T08:42:33.763521323Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format"}
+{"Time":"2026-12-11T08:42:33.763548115Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"=== RUN   Test_getMetadataServiceUrlParams/wrong_format\n"}
+{"Time":"2026-12-11T08:42:33.763772798Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"2026-12-11T08:42:33.763Z\t\u001b[31mERROR\u001b[0m\tmetadata/client.go:257\t[Metadata] could not parse the metadata service url parameters to map, err=invalid character 'x' looking for beginning of value\n"}
+{"Time":"2026-12-11T08:42:33.763816786Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"dubbo.apache.org/dubbo-go/v3/metadata.getMetadataServiceUrlParams\n"}
+{"Time":"2026-12-11T08:42:33.763839027Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"\t/dubbo-go/metadata/client.go:257\n"}
+{"Time":"2026-12-11T08:42:33.76386622Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"dubbo.apache.org/dubbo-go/v3/metadata.Test_getMetadataServiceUrlParams.func1\n"}
+{"Time":"2026-12-11T08:42:33.763899768Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"\t/dubbo-go/metadata/client_test.go:238\n"}
+{"Time":"2026-12-11T08:42:33.763928103Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"testing.tRunner\n"}
+{"Time":"2026-12-11T08:42:33.763957708Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"\t/usr/local/go/src/testing/testing.go:2036\n"}
+{"Time":"2026-12-11T08:42:33.764014751Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams","Output":"--- PASS: Test_getMetadataServiceUrlParams (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.76404915Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/normal","Output":"    --- PASS: Test_getMetadataServiceUrlParams/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.764070023Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.764092835Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Output":"    --- PASS: Test_getMetadataServiceUrlParams/wrong_format (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.764116175Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams/wrong_format","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.764147656Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_getMetadataServiceUrlParams","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76417173Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedServiceURLs"}
+{"Time":"2026-12-11T08:42:33.764194938Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedServiceURLs","Output":"=== RUN   TestDefaultMetadataServiceGetExportedServiceURLs\n"}
+{"Time":"2026-12-11T08:42:33.764250383Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedServiceURLs","Output":"--- PASS: TestDefaultMetadataServiceGetExportedServiceURLs (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.764283022Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedServiceURLs","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.764339813Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs"}
+{"Time":"2026-12-11T08:42:33.764367105Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs\n"}
+{"Time":"2026-12-11T08:42:33.764396881Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_exact"}
+{"Time":"2026-12-11T08:42:33.764417533Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_exact","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/all_exact\n"}
+{"Time":"2026-12-11T08:42:33.764443682Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/interface_*"}
+{"Time":"2026-12-11T08:42:33.764468205Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/interface_*","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/interface_*\n"}
+{"Time":"2026-12-11T08:42:33.764506075Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/group_*"}
+{"Time":"2026-12-11T08:42:33.764527593Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/group_*","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/group_*\n"}
+{"Time":"2026-12-11T08:42:33.764563482Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/version_*"}
+{"Time":"2026-12-11T08:42:33.764588958Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/version_*","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/version_*\n"}
+{"Time":"2026-12-11T08:42:33.764740986Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/protocol_*"}
+{"Time":"2026-12-11T08:42:33.764770207Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/protocol_*","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/protocol_*\n"}
+{"Time":"2026-12-11T08:42:33.764920887Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_*"}
+{"Time":"2026-12-11T08:42:33.764947377Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_*","Output":"=== RUN   TestDefaultMetadataServiceGetExportedURLs/all_*\n"}
+{"Time":"2026-12-11T08:42:33.765050361Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs","Output":"--- PASS: TestDefaultMetadataServiceGetExportedURLs (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765080063Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_exact","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/all_exact (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765099699Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_exact","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765123237Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/interface_*","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/interface_* (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765153562Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/interface_*","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765179403Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/group_*","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/group_* (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765205279Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/group_*","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765230522Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/version_*","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/version_* (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765262961Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/version_*","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765287483Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/protocol_*","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/protocol_* (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765336878Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/protocol_*","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765365498Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_*","Output":"    --- PASS: TestDefaultMetadataServiceGetExportedURLs/all_* (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765407851Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs/all_*","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765440621Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetExportedURLs","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765463095Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo"}
+{"Time":"2026-12-11T08:42:33.765486571Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataInfo\n"}
+{"Time":"2026-12-11T08:42:33.765514963Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/normal"}
+{"Time":"2026-12-11T08:42:33.765541096Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/normal","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataInfo/normal\n"}
+{"Time":"2026-12-11T08:42:33.765575922Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/empty_revision"}
+{"Time":"2026-12-11T08:42:33.765599111Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/empty_revision","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataInfo/empty_revision\n"}
+{"Time":"2026-12-11T08:42:33.765630964Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match"}
+{"Time":"2026-12-11T08:42:33.765656103Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataInfo/revision_not_match\n"}
+{"Time":"2026-12-11T08:42:33.765698834Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match","Output":"2026-12-11T08:42:33.765Z\t\u001b[33mWARN\u001b[0m\tmetadata/metadata_service.go:103\t[Metadata] metadata not found for revision=2\n"}
+{"Time":"2026-12-11T08:42:33.7657653Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo","Output":"--- PASS: TestDefaultMetadataServiceGetMetadataInfo (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765801452Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/normal","Output":"    --- PASS: TestDefaultMetadataServiceGetMetadataInfo/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765828298Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765851967Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/empty_revision","Output":"    --- PASS: TestDefaultMetadataServiceGetMetadataInfo/empty_revision (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765884813Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/empty_revision","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765906401Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match","Output":"    --- PASS: TestDefaultMetadataServiceGetMetadataInfo/revision_not_match (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.765961336Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.765988133Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataInfo","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76600386Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL"}
+{"Time":"2026-12-11T08:42:33.766021836Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataServiceURL\n"}
+{"Time":"2026-12-11T08:42:33.766052062Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL/normal"}
+{"Time":"2026-12-11T08:42:33.766084287Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL/normal","Output":"=== RUN   TestDefaultMetadataServiceGetMetadataServiceURL/normal\n"}
+{"Time":"2026-12-11T08:42:33.766121599Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL","Output":"--- PASS: TestDefaultMetadataServiceGetMetadataServiceURL (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766155428Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL/normal","Output":"    --- PASS: TestDefaultMetadataServiceGetMetadataServiceURL/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766183369Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.766206023Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetMetadataServiceURL","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.766228176Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs"}
+{"Time":"2026-12-11T08:42:33.766254448Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs","Output":"=== RUN   TestDefaultMetadataServiceGetSubscribedURLs\n"}
+{"Time":"2026-12-11T08:42:33.766278572Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs/normal"}
+{"Time":"2026-12-11T08:42:33.766335206Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs/normal","Output":"=== RUN   TestDefaultMetadataServiceGetSubscribedURLs/normal\n"}
+{"Time":"2026-12-11T08:42:33.766391221Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs","Output":"--- PASS: TestDefaultMetadataServiceGetSubscribedURLs (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766492394Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs/normal","Output":"    --- PASS: TestDefaultMetadataServiceGetSubscribedURLs/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766518673Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76653561Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceGetSubscribedURLs","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.766562102Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper"}
+{"Time":"2026-12-11T08:42:33.766585252Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper","Output":"=== RUN   TestDefaultMetadataServiceMethodMapper\n"}
+{"Time":"2026-12-11T08:42:33.766625585Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper/normal"}
+{"Time":"2026-12-11T08:42:33.766647502Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper/normal","Output":"=== RUN   TestDefaultMetadataServiceMethodMapper/normal\n"}
+{"Time":"2026-12-11T08:42:33.766682473Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper","Output":"--- PASS: TestDefaultMetadataServiceMethodMapper (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766715239Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper/normal","Output":"    --- PASS: TestDefaultMetadataServiceMethodMapper/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766741099Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.76677105Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceMethodMapper","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.766792016Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL"}
+{"Time":"2026-12-11T08:42:33.766813695Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL","Output":"=== RUN   TestDefaultMetadataServiceSetMetadataServiceURL\n"}
+{"Time":"2026-12-11T08:42:33.766847124Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL/normal"}
+{"Time":"2026-12-11T08:42:33.766868374Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL/normal","Output":"=== RUN   TestDefaultMetadataServiceSetMetadataServiceURL/normal\n"}
+{"Time":"2026-12-11T08:42:33.766901784Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL","Output":"--- PASS: TestDefaultMetadataServiceSetMetadataServiceURL (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766931004Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL/normal","Output":"    --- PASS: TestDefaultMetadataServiceSetMetadataServiceURL/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.766966223Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.766990177Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceSetMetadataServiceURL","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.767012881Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceVersion"}
+{"Time":"2026-12-11T08:42:33.767045772Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceVersion","Output":"=== RUN   TestDefaultMetadataServiceVersion\n"}
+{"Time":"2026-12-11T08:42:33.767082792Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceVersion","Output":"--- PASS: TestDefaultMetadataServiceVersion (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.767112382Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDefaultMetadataServiceVersion","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.767134183Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport"}
+{"Time":"2026-12-11T08:42:33.76715731Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport","Output":"=== RUN   Test_serviceExporterExport\n"}
+{"Time":"2026-12-11T08:42:33.767187203Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/normal"}
+{"Time":"2026-12-11T08:42:33.767209293Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/normal","Output":"=== RUN   Test_serviceExporterExport/normal\n"}
+{"Time":"2026-12-11T08:42:33.768680012Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error"}
+{"Time":"2026-12-11T08:42:33.768713421Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"=== RUN   Test_serviceExporterExport/get_methods_error\n"}
+{"Time":"2026-12-11T08:42:33.768998487Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"2026-12-11T08:42:33.768Z\t\u001b[31mERROR\u001b[0m\tmetadata/metadata_service.go:190\t[Metadata] The service org.apache.dubbo.metadata.MetadataService needExport the protocol dubbo error! Error message is service already defined: dubbo-app/org.apache.dubbo.metadata.MetadataService:1.0.0.\n"}
+{"Time":"2026-12-11T08:42:33.769044979Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"dubbo.apache.org/dubbo-go/v3/metadata.(*serviceExporter).exportDubbo\n"}
+{"Time":"2026-12-11T08:42:33.769059488Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"\t/dubbo-go/metadata/metadata_service.go:190\n"}
+{"Time":"2026-12-11T08:42:33.769070973Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"dubbo.apache.org/dubbo-go/v3/metadata.(*serviceExporter).Export\n"}
+{"Time":"2026-12-11T08:42:33.769082591Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"\t/dubbo-go/metadata/metadata_service.go:159\n"}
+{"Time":"2026-12-11T08:42:33.769093432Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"dubbo.apache.org/dubbo-go/v3/metadata.Test_serviceExporterExport.func3\n"}
+{"Time":"2026-12-11T08:42:33.769104241Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"\t/dubbo-go/metadata/metadata_service_test.go:342\n"}
+{"Time":"2026-12-11T08:42:33.769114658Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"testing.tRunner\n"}
+{"Time":"2026-12-11T08:42:33.769125741Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"\t/usr/local/go/src/testing/testing.go:2036\n"}
+{"Time":"2026-12-11T08:42:33.769138747Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/port_==_0"}
+{"Time":"2026-12-11T08:42:33.769148341Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/port_==_0","Output":"=== RUN   Test_serviceExporterExport/port_==_0\n"}
+{"Time":"2026-12-11T08:42:33.769837585Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport","Output":"--- PASS: Test_serviceExporterExport (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.769882396Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/normal","Output":"    --- PASS: Test_serviceExporterExport/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.769897762Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.769917411Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Output":"    --- PASS: Test_serviceExporterExport/get_methods_error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.769930193Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/get_methods_error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.769939669Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/port_==_0","Output":"    --- PASS: Test_serviceExporterExport/port_==_0 (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.769951336Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport/port_==_0","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.769960183Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"Test_serviceExporterExport","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.769969071Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService"}
+{"Time":"2026-12-11T08:42:33.769978476Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService","Output":"=== RUN   TestAddService\n"}
+{"Time":"2026-12-11T08:42:33.769989301Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService/add"}
+{"Time":"2026-12-11T08:42:33.769998449Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService/add","Output":"=== RUN   TestAddService/add\n"}
+{"Time":"2026-12-11T08:42:33.770017265Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService","Output":"--- PASS: TestAddService (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770029189Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService/add","Output":"    --- PASS: TestAddService/add (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770039787Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService/add","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770048735Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddService","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770057017Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL"}
+{"Time":"2026-12-11T08:42:33.770065861Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL","Output":"=== RUN   TestAddSubscribeURL\n"}
+{"Time":"2026-12-11T08:42:33.770075881Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL/addSub"}
+{"Time":"2026-12-11T08:42:33.770085056Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL/addSub","Output":"=== RUN   TestAddSubscribeURL/addSub\n"}
+{"Time":"2026-12-11T08:42:33.770100082Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL","Output":"--- PASS: TestAddSubscribeURL (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770112306Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL/addSub","Output":"    --- PASS: TestAddSubscribeURL/addSub (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770128177Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL/addSub","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770136898Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddSubscribeURL","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770145224Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo"}
+{"Time":"2026-12-11T08:42:33.77015369Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo","Output":"=== RUN   TestGetMetadataInfo\n"}
+{"Time":"2026-12-11T08:42:33.770163855Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo/get"}
+{"Time":"2026-12-11T08:42:33.770175011Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo/get","Output":"=== RUN   TestGetMetadataInfo/get\n"}
+{"Time":"2026-12-11T08:42:33.770186295Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo","Output":"--- PASS: TestGetMetadataInfo (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770197433Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo/get","Output":"    --- PASS: TestGetMetadataInfo/get (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770212598Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo/get","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770221607Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataInfo","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770229984Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveService"}
+{"Time":"2026-12-11T08:42:33.770238575Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveService","Output":"=== RUN   TestRemoveService\n"}
+{"Time":"2026-12-11T08:42:33.770269796Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveService","Output":"--- PASS: TestRemoveService (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770285887Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveService","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770324232Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveSubscribeURL"}
+{"Time":"2026-12-11T08:42:33.770334699Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveSubscribeURL","Output":"=== RUN   TestRemoveSubscribeURL\n"}
+{"Time":"2026-12-11T08:42:33.770446755Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveSubscribeURL","Output":"--- PASS: TestRemoveSubscribeURL (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770469905Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestRemoveSubscribeURL","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770479567Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService"}
+{"Time":"2026-12-11T08:42:33.770488521Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService","Output":"=== RUN   TestGetMetadataService\n"}
+{"Time":"2026-12-11T08:42:33.770504884Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService/getMetadataService"}
+{"Time":"2026-12-11T08:42:33.770514562Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService/getMetadataService","Output":"=== RUN   TestGetMetadataService/getMetadataService\n"}
+{"Time":"2026-12-11T08:42:33.77052632Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService","Output":"--- PASS: TestGetMetadataService (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770538435Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService/getMetadataService","Output":"    --- PASS: TestGetMetadataService/getMetadataService (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770554078Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService/getMetadataService","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770563382Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataService","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770571924Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewOptions"}
+{"Time":"2026-12-11T08:42:33.770580492Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewOptions","Output":"=== RUN   TestNewOptions\n"}
+{"Time":"2026-12-11T08:42:33.770595716Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewOptions","Output":"--- PASS: TestNewOptions (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770610911Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewOptions","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770619953Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewReportOptions"}
+{"Time":"2026-12-11T08:42:33.770628659Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewReportOptions","Output":"=== RUN   TestNewReportOptions\n"}
+{"Time":"2026-12-11T08:42:33.770645091Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewReportOptions","Output":"--- PASS: TestNewReportOptions (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770655401Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestNewReportOptions","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.77066405Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestProtocolOptions"}
+{"Time":"2026-12-11T08:42:33.770678Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestProtocolOptions","Output":"=== RUN   TestProtocolOptions\n"}
+{"Time":"2026-12-11T08:42:33.770695738Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestProtocolOptions","Output":"--- PASS: TestProtocolOptions (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.770711049Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestProtocolOptions","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.770719807Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestWithAddressProtocolParsing"}
+{"Time":"2026-12-11T08:42:33.770728552Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestWithAddressProtocolParsing","Output":"=== RUN   TestWithAddressProtocolParsing\n"}
+{"Time":"2026-12-11T08:42:33.770744598Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestWithAddressProtocolParsing","Output":"--- PASS: TestWithAddressProtocolParsing (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.803250743Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestWithAddressProtocolParsing","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.803346029Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestReportOptionsToUrl"}
+{"Time":"2026-12-11T08:42:33.803362911Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestReportOptionsToUrl","Output":"=== RUN   TestReportOptionsToUrl\n"}
+{"Time":"2026-12-11T08:42:33.803387089Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestReportOptionsToUrl","Output":"--- PASS: TestReportOptionsToUrl (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.803400639Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestReportOptionsToUrl","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.803410806Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry"}
+{"Time":"2026-12-11T08:42:33.803419608Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"=== RUN   TestFromRegistry\n"}
+{"Time":"2026-12-11T08:42:33.803432006Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"2026-12-11T08:42:33.771Z\t\u001b[31mERROR\u001b[0m\tmetadata/options.go:146\t[Metadata] parse registry timeout config, err=invalid\n"}
+{"Time":"2026-12-11T08:42:33.8034569Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"dubbo.apache.org/dubbo-go/v3/metadata.fromRegistry\n"}
+{"Time":"2026-12-11T08:42:33.803470094Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"\t/dubbo-go/metadata/options.go:146\n"}
+{"Time":"2026-12-11T08:42:33.803481454Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"dubbo.apache.org/dubbo-go/v3/metadata.TestFromRegistry\n"}
+{"Time":"2026-12-11T08:42:33.803497655Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"\t/dubbo-go/metadata/options_test.go:144\n"}
+{"Time":"2026-12-11T08:42:33.803522687Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"testing.tRunner\n"}
+{"Time":"2026-12-11T08:42:33.803546768Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"\t/usr/local/go/src/testing/testing.go:2036\n"}
+{"Time":"2026-12-11T08:42:33.803577146Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Output":"--- PASS: TestFromRegistry (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.803602927Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestFromRegistry","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.803634901Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestInitRegistryMetadataReport"}
+{"Time":"2026-12-11T08:42:33.803658443Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestInitRegistryMetadataReport","Output":"=== RUN   TestInitRegistryMetadataReport\n"}
+{"Time":"2026-12-11T08:42:33.803688708Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestInitRegistryMetadataReport","Output":"--- PASS: TestInitRegistryMetadataReport (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.803737432Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestInitRegistryMetadataReport","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.803766096Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestOptionsOverride"}
+{"Time":"2026-12-11T08:42:33.803789147Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestOptionsOverride","Output":"=== RUN   TestOptionsOverride\n"}
+{"Time":"2026-12-11T08:42:33.803887687Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestOptionsOverride","Output":"--- PASS: TestOptionsOverride (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.803905486Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestOptionsOverride","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.803918001Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata"}
+{"Time":"2026-12-11T08:42:33.803939362Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata","Output":"=== RUN   TestDelegateMetadataReportGetAppMetadata\n"}
+{"Time":"2026-12-11T08:42:33.803964083Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/normal"}
+{"Time":"2026-12-11T08:42:33.803988469Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/normal","Output":"=== RUN   TestDelegateMetadataReportGetAppMetadata/normal\n"}
+{"Time":"2026-12-11T08:42:33.804019127Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/error"}
+{"Time":"2026-12-11T08:42:33.804042667Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/error","Output":"=== RUN   TestDelegateMetadataReportGetAppMetadata/error\n"}
+{"Time":"2026-12-11T08:42:33.804072659Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata","Output":"--- PASS: TestDelegateMetadataReportGetAppMetadata (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804113882Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/normal","Output":"    --- PASS: TestDelegateMetadataReportGetAppMetadata/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804147003Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804174937Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/error","Output":"    --- PASS: TestDelegateMetadataReportGetAppMetadata/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804207179Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804230246Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetAppMetadata","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804251847Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata"}
+{"Time":"2026-12-11T08:42:33.804275471Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata","Output":"=== RUN   TestDelegateMetadataReportPublishAppMetadata\n"}
+{"Time":"2026-12-11T08:42:33.804341862Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/normal"}
+{"Time":"2026-12-11T08:42:33.80436648Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/normal","Output":"=== RUN   TestDelegateMetadataReportPublishAppMetadata/normal\n"}
+{"Time":"2026-12-11T08:42:33.804395365Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/error"}
+{"Time":"2026-12-11T08:42:33.804417078Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/error","Output":"=== RUN   TestDelegateMetadataReportPublishAppMetadata/error\n"}
+{"Time":"2026-12-11T08:42:33.804495627Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata","Output":"--- PASS: TestDelegateMetadataReportPublishAppMetadata (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804531663Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/normal","Output":"    --- PASS: TestDelegateMetadataReportPublishAppMetadata/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804564675Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804589253Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/error","Output":"    --- PASS: TestDelegateMetadataReportPublishAppMetadata/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.804616136Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804638046Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportPublishAppMetadata","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.804659507Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping"}
+{"Time":"2026-12-11T08:42:33.804693992Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping","Output":"=== RUN   TestDelegateMetadataReportGetServiceAppMapping\n"}
+{"Time":"2026-12-11T08:42:33.804748039Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/normal"}
+{"Time":"2026-12-11T08:42:33.804773041Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/normal","Output":"=== RUN   TestDelegateMetadataReportGetServiceAppMapping/normal\n"}
+{"Time":"2026-12-11T08:42:33.80486391Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/error"}
+{"Time":"2026-12-11T08:42:33.804894812Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/error","Output":"=== RUN   TestDelegateMetadataReportGetServiceAppMapping/error\n"}
+{"Time":"2026-12-11T08:42:33.804924673Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping","Output":"--- PASS: TestDelegateMetadataReportGetServiceAppMapping (0.03s)\n"}
+{"Time":"2026-12-11T08:42:33.804960619Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/normal","Output":"    --- PASS: TestDelegateMetadataReportGetServiceAppMapping/normal (0.03s)\n"}
+{"Time":"2026-12-11T08:42:33.804989117Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/normal","Elapsed":0.03}
+{"Time":"2026-12-11T08:42:33.805029877Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/error","Output":"    --- PASS: TestDelegateMetadataReportGetServiceAppMapping/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805057578Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.80507875Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportGetServiceAppMapping","Elapsed":0.03}
+{"Time":"2026-12-11T08:42:33.805103174Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping"}
+{"Time":"2026-12-11T08:42:33.805125777Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping","Output":"=== RUN   TestDelegateMetadataReportRegisterServiceAppMapping\n"}
+{"Time":"2026-12-11T08:42:33.80515076Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/normal"}
+{"Time":"2026-12-11T08:42:33.805175675Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/normal","Output":"=== RUN   TestDelegateMetadataReportRegisterServiceAppMapping/normal\n"}
+{"Time":"2026-12-11T08:42:33.805206194Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/error"}
+{"Time":"2026-12-11T08:42:33.805229611Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/error","Output":"=== RUN   TestDelegateMetadataReportRegisterServiceAppMapping/error\n"}
+{"Time":"2026-12-11T08:42:33.805260116Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping","Output":"--- PASS: TestDelegateMetadataReportRegisterServiceAppMapping (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805289793Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/normal","Output":"    --- PASS: TestDelegateMetadataReportRegisterServiceAppMapping/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805346627Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805374254Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/error","Output":"    --- PASS: TestDelegateMetadataReportRegisterServiceAppMapping/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805412486Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805434275Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRegisterServiceAppMapping","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805457223Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener"}
+{"Time":"2026-12-11T08:42:33.805479732Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener","Output":"=== RUN   TestDelegateMetadataReportRemoveServiceAppMappingListener\n"}
+{"Time":"2026-12-11T08:42:33.805505794Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/normal"}
+{"Time":"2026-12-11T08:42:33.805536275Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/normal","Output":"=== RUN   TestDelegateMetadataReportRemoveServiceAppMappingListener/normal\n"}
+{"Time":"2026-12-11T08:42:33.805563268Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/error"}
+{"Time":"2026-12-11T08:42:33.805586689Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/error","Output":"=== RUN   TestDelegateMetadataReportRemoveServiceAppMappingListener/error\n"}
+{"Time":"2026-12-11T08:42:33.805623295Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener","Output":"--- PASS: TestDelegateMetadataReportRemoveServiceAppMappingListener (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805656679Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/normal","Output":"    --- PASS: TestDelegateMetadataReportRemoveServiceAppMappingListener/normal (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805686083Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/normal","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805716892Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/error","Output":"    --- PASS: TestDelegateMetadataReportRemoveServiceAppMappingListener/error (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805744546Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/error","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805769108Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805800182Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReport"}
+{"Time":"2026-12-11T08:42:33.805822286Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReport","Output":"=== RUN   TestGetMetadataReport\n"}
+{"Time":"2026-12-11T08:42:33.805853299Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReport","Output":"--- PASS: TestGetMetadataReport (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.805886001Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReport","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.805907699Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReportByRegistry"}
+{"Time":"2026-12-11T08:42:33.805928881Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReportByRegistry","Output":"=== RUN   TestGetMetadataReportByRegistry\n"}
+{"Time":"2026-12-11T08:42:33.805959733Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReportByRegistry","Output":"--- PASS: TestGetMetadataReportByRegistry (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.80598581Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReportByRegistry","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.806008199Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReports"}
+{"Time":"2026-12-11T08:42:33.806030394Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReports","Output":"=== RUN   TestGetMetadataReports\n"}
+{"Time":"2026-12-11T08:42:33.806059767Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReports","Output":"--- PASS: TestGetMetadataReports (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.806086057Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataReports","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.806108159Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataType"}
+{"Time":"2026-12-11T08:42:33.806129409Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataType","Output":"=== RUN   TestGetMetadataType\n"}
+{"Time":"2026-12-11T08:42:33.806163618Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataType","Output":"--- PASS: TestGetMetadataType (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.80618691Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestGetMetadataType","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.806208787Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddMetadataReport"}
+{"Time":"2026-12-11T08:42:33.806229374Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddMetadataReport","Output":"=== RUN   TestAddMetadataReport\n"}
+{"Time":"2026-12-11T08:42:33.806257666Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddMetadataReport","Output":"2026-12-11T08:42:33.804Z\t\u001b[33mWARN\u001b[0m\tmetadata/report_instance.go:47\t[Metadata] no metadata report factory of protocol registryId found, please check if the metadata report factory is imported\n"}
+{"Time":"2026-12-11T08:42:33.806324031Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddMetadataReport","Output":"--- PASS: TestAddMetadataReport (0.00s)\n"}
+{"Time":"2026-12-11T08:42:33.806357921Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Test":"TestAddMetadataReport","Elapsed":0}
+{"Time":"2026-12-11T08:42:33.806428759Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Output":"PASS\n"}
+{"Time":"2026-12-11T08:42:33.808757678Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Output":"ok  \tdubbo.apache.org/dubbo-go/v3/metadata\t0.089s\n"}
+{"Time":"2026-12-11T08:42:33.808812299Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/metadata","Elapsed":0.09}
+{"Time":"2026-12-11T08:45:08.676568279Z","Action":"start","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery"}
+{"Time":"2026-12-11T08:45:08.743272958Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryRegister"}
+{"Time":"2026-12-11T08:45:08.743368409Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryRegister","Output":"=== RUN   TestServiceDiscoveryRegistryRegister\n"}
+{"Time":"2026-12-11T08:45:08.744750466Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryRegister","Output":"--- PASS: TestServiceDiscoveryRegistryRegister (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.74479506Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryRegister","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.744811265Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe"}
+{"Time":"2026-12-11T08:45:08.744821217Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"=== RUN   TestServiceDiscoveryRegistrySubscribe\n"}
+{"Time":"2026-12-11T08:45:08.74522845Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:342\t[Registry][ServiceDiscovery] find initial mapping applications \"HashSet\\ntest-app\" for service test-group/org.apache.dubbo.test.TestService\n"}
+{"Time":"2026-12-11T08:45:08.745351694Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:367\t[Registry][ServiceDiscovery] synchronized instance notification on application test-app subscription, instance list size %!s(int=0)\n"}
+{"Time":"2026-12-11T08:45:08.745409721Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=0\n"}
+{"Time":"2026-12-11T08:45:08.745444001Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:381\t[Registry][ServiceDiscovery] start subscribing to registry for applications=HashSet\n"}
+{"Time":"2026-12-11T08:45:08.745471626Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"test-app with a new go routine\n"}
+{"Time":"2026-12-11T08:45:08.745512274Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Output":"--- PASS: TestServiceDiscoveryRegistrySubscribe (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.745539805Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistrySubscribe","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.745560622Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe"}
+{"Time":"2026-12-11T08:45:08.745571847Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"=== RUN   TestServiceDiscoveryRegistryUnSubscribe\n"}
+{"Time":"2026-12-11T08:45:08.745820251Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:342\t[Registry][ServiceDiscovery] find initial mapping applications \"HashSet\\ntest-app\" for service org.apache.dubbo.test.TestService\n"}
+{"Time":"2026-12-11T08:45:08.745876254Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:367\t[Registry][ServiceDiscovery] synchronized instance notification on application test-app subscription, instance list size %!s(int=0)\n"}
+{"Time":"2026-12-11T08:45:08.745904628Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=0\n"}
+{"Time":"2026-12-11T08:45:08.745931873Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:381\t[Registry][ServiceDiscovery] start subscribing to registry for applications=HashSet\n"}
+{"Time":"2026-12-11T08:45:08.745951593Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"test-app with a new go routine\n"}
+{"Time":"2026-12-11T08:45:08.745993522Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Output":"--- PASS: TestServiceDiscoveryRegistryUnSubscribe (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.746024063Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribe","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.746041753Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure"}
+{"Time":"2026-12-11T08:45:08.746058564Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"=== RUN   TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure\n"}
+{"Time":"2026-12-11T08:45:08.746084486Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:342\t[Registry][ServiceDiscovery] find initial mapping applications \"HashSet\\ntest-app\" for service org.apache.dubbo.test.TestService\n"}
+{"Time":"2026-12-11T08:45:08.746104075Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:367\t[Registry][ServiceDiscovery] synchronized instance notification on application test-app subscription, instance list size %!s(int=0)\n"}
+{"Time":"2026-12-11T08:45:08.746129768Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=0\n"}
+{"Time":"2026-12-11T08:45:08.746161498Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_discovery_registry.go:381\t[Registry][ServiceDiscovery] start subscribing to registry for applications=HashSet\n"}
+{"Time":"2026-12-11T08:45:08.74619107Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"test-app with a new go routine\n"}
+{"Time":"2026-12-11T08:45:08.74622143Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Output":"--- PASS: TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.746253984Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.74626944Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup"}
+{"Time":"2026-12-11T08:45:08.746284026Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup\n"}
+{"Time":"2026-12-11T08:45:08.746626711Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.746663324Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.746675907Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata"}
+{"Time":"2026-12-11T08:45:08.746685646Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata\n"}
+{"Time":"2026-12-11T08:45:08.747129699Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.747170637Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.747188501Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata"}
+{"Time":"2026-12-11T08:45:08.747203359Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata\n"}
+{"Time":"2026-12-11T08:45:08.747562492Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.747608379Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.747631946Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_AllSuccess"}
+{"Time":"2026-12-11T08:45:08.74765238Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_AllSuccess","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegister_AllSuccess\n"}
+{"Time":"2026-12-11T08:45:08.747676211Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_AllSuccess","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegister_AllSuccess (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.747693036Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_AllSuccess","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.747713331Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_PartialFail"}
+{"Time":"2026-12-11T08:45:08.747737518Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_PartialFail","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegister_PartialFail\n"}
+{"Time":"2026-12-11T08:45:08.747769601Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_PartialFail","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegister_PartialFail (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.747819268Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_PartialFail","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.747844962Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_NoInstances"}
+{"Time":"2026-12-11T08:45:08.74786456Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_NoInstances","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegister_NoInstances\n"}
+{"Time":"2026-12-11T08:45:08.747888477Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_NoInstances","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegister_NoInstances (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.74791869Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_NoInstances","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.74793874Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_Concurrent"}
+{"Time":"2026-12-11T08:45:08.747961281Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_Concurrent","Output":"=== RUN   TestServiceDiscoveryRegistryUnRegister_Concurrent\n"}
+{"Time":"2026-12-11T08:45:08.780427945Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_Concurrent","Output":"--- PASS: TestServiceDiscoveryRegistryUnRegister_Concurrent (0.03s)\n"}
+{"Time":"2026-12-11T08:45:08.780497894Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceDiscoveryRegistryUnRegister_Concurrent","Elapsed":0.03}
+{"Time":"2026-12-11T08:45:08.780516783Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions"}
+{"Time":"2026-12-11T08:45:08.780528904Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions","Output":"=== RUN   TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions\n"}
+{"Time":"2026-12-11T08:45:08.781044837Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=3\n"}
+{"Time":"2026-12-11T08:45:08.781253784Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions","Output":"--- PASS: TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.78133847Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.781355449Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart"}
+{"Time":"2026-12-11T08:45:08.781366125Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Output":"=== RUN   TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart\n"}
+{"Time":"2026-12-11T08:45:08.781800001Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=3\n"}
+{"Time":"2026-12-11T08:45:08.782048358Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=2\n"}
+{"Time":"2026-12-11T08:45:08.78217719Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=3\n"}
+{"Time":"2026-12-11T08:45:08.782408906Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Output":"--- PASS: TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.7824499Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.782463526Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged"}
+{"Time":"2026-12-11T08:45:08.782474729Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"=== RUN   TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged\n"}
+{"Time":"2026-12-11T08:45:08.782748822Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=1\n"}
+{"Time":"2026-12-11T08:45:08.782788528Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=1\n"}
+{"Time":"2026-12-11T08:45:08.782851842Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=1\n"}
+{"Time":"2026-12-11T08:45:08.782981666Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=1\n"}
+{"Time":"2026-12-11T08:45:08.783020052Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Output":"--- PASS: TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.783038866Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.783050721Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic"}
+{"Time":"2026-12-11T08:45:08.783060616Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic","Output":"=== RUN   TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic\n"}
+{"Time":"2026-12-11T08:45:08.783180995Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic","Output":"2026-12-11 08:45:08\t\u001b[34mINFO\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:101\t[Registry][ServiceDiscovery] received instance notification event, service=test-app size=1\n"}
+{"Time":"2026-12-11T08:45:08.783224931Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic","Output":"2026-12-11 08:45:08\t\u001b[33mWARN\u001b[0m\tservicediscovery/service_instances_changed_listener_impl.go:132\t[Registry][ServiceDiscovery] metadata info is nil for instance 127.0.0.1 (revision rev-20003-nil-metadata), skipping this instance\n"}
+{"Time":"2026-12-11T08:45:08.783365061Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic","Output":"--- PASS: TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.783407986Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.783420986Z","Action":"run","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestCreateInstanceCarriesEnvironmentMetadata"}
+{"Time":"2026-12-11T08:45:08.783430824Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestCreateInstanceCarriesEnvironmentMetadata","Output":"=== RUN   TestCreateInstanceCarriesEnvironmentMetadata\n"}
+{"Time":"2026-12-11T08:45:08.783458611Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestCreateInstanceCarriesEnvironmentMetadata","Output":"--- PASS: TestCreateInstanceCarriesEnvironmentMetadata (0.00s)\n"}
+{"Time":"2026-12-11T08:45:08.783483557Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Test":"TestCreateInstanceCarriesEnvironmentMetadata","Elapsed":0}
+{"Time":"2026-12-11T08:45:08.783505494Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Output":"PASS\n"}
+{"Time":"2026-12-11T08:45:08.78764171Z","Action":"output","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Output":"ok  \tdubbo.apache.org/dubbo-go/v3/registry/servicediscovery\t0.111s\n"}
+{"Time":"2026-12-11T08:45:08.787695802Z","Action":"pass","Package":"dubbo.apache.org/dubbo-go/v3/registry/servicediscovery","Elapsed":0.111}
+"Test":"TestAddMetadataReport"
+"Test":"TestAddService"
+"Test":"TestAddService/add"
+"Test":"TestAddSubscribeURL"
+"Test":"TestAddSubscribeURL/addSub"
+"Test":"TestCreateInstanceCarriesEnvironmentMetadata"
+"Test":"TestDefaultMetadataServiceGetExportedServiceURLs"
+"Test":"TestDefaultMetadataServiceGetExportedURLs"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/all_*"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/all_exact"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/group_*"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/interface_*"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/protocol_*"
+"Test":"TestDefaultMetadataServiceGetExportedURLs/version_*"
+"Test":"TestDefaultMetadataServiceGetMetadataInfo"
+"Test":"TestDefaultMetadataServiceGetMetadataInfo/empty_revision"
+"Test":"TestDefaultMetadataServiceGetMetadataInfo/normal"
+"Test":"TestDefaultMetadataServiceGetMetadataInfo/revision_not_match"
+"Test":"TestDefaultMetadataServiceGetMetadataServiceURL"
+"Test":"TestDefaultMetadataServiceGetMetadataServiceURL/normal"
+"Test":"TestDefaultMetadataServiceGetSubscribedURLs"
+"Test":"TestDefaultMetadataServiceGetSubscribedURLs/normal"
+"Test":"TestDefaultMetadataServiceMethodMapper"
+"Test":"TestDefaultMetadataServiceMethodMapper/normal"
+"Test":"TestDefaultMetadataServiceSetMetadataServiceURL"
+"Test":"TestDefaultMetadataServiceSetMetadataServiceURL/normal"
+"Test":"TestDefaultMetadataServiceVersion"
+"Test":"TestDelegateMetadataReportGetAppMetadata"
+"Test":"TestDelegateMetadataReportGetAppMetadata/error"
+"Test":"TestDelegateMetadataReportGetAppMetadata/normal"
+"Test":"TestDelegateMetadataReportGetServiceAppMapping"
+"Test":"TestDelegateMetadataReportGetServiceAppMapping/error"
+"Test":"TestDelegateMetadataReportGetServiceAppMapping/normal"
+"Test":"TestDelegateMetadataReportPublishAppMetadata"
+"Test":"TestDelegateMetadataReportPublishAppMetadata/error"
+"Test":"TestDelegateMetadataReportPublishAppMetadata/normal"
+"Test":"TestDelegateMetadataReportRegisterServiceAppMapping"
+"Test":"TestDelegateMetadataReportRegisterServiceAppMapping/error"
+"Test":"TestDelegateMetadataReportRegisterServiceAppMapping/normal"
+"Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener"
+"Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/error"
+"Test":"TestDelegateMetadataReportRemoveServiceAppMappingListener/normal"
+"Test":"TestFromRegistry"
+"Test":"TestGetMetadataFromMetadataReport"
+"Test":"TestGetMetadataFromMetadataReport/error"
+"Test":"TestGetMetadataFromMetadataReport/no_report_instance"
+"Test":"TestGetMetadataFromMetadataReport/normal"
+"Test":"TestGetMetadataFromRpc"
+"Test":"TestGetMetadataFromRpc/invoke_timeout"
+"Test":"TestGetMetadataFromRpc/normal"
+"Test":"TestGetMetadataFromRpc/refer_error"
+"Test":"TestGetMetadataInfo"
+"Test":"TestGetMetadataInfo/get"
+"Test":"TestGetMetadataReport"
+"Test":"TestGetMetadataReportByRegistry"
+"Test":"TestGetMetadataReports"
+"Test":"TestGetMetadataService"
+"Test":"TestGetMetadataService/getMetadataService"
+"Test":"TestGetMetadataType"
+"Test":"TestHessian"
+"Test":"TestInitRegistryMetadataReport"
+"Test":"TestMetadataInfoAddService"
+"Test":"TestMetadataInfoAddSubscribeURL"
+"Test":"TestMetadataInfoRemoveServiceKeepsRemainingMatchKeyService"
+"Test":"TestMetadataInfoRemoveServiceWithClonedURL"
+"Test":"TestMetadataInfoRemoveSubscribeURLWithClonedURL"
+"Test":"TestNewMetadataInfo"
+"Test":"TestNewMetadataInfoWithParams"
+"Test":"TestNewOptions"
+"Test":"TestNewReportOptions"
+"Test":"TestNewServiceInfoWithURL"
+"Test":"TestOptionsOverride"
+"Test":"TestProtocolOptions"
+"Test":"TestRemoveService"
+"Test":"TestRemoveSubscribeURL"
+"Test":"TestReportOptionsToUrl"
+"Test":"TestServiceDiscoveryRegistryRegister"
+"Test":"TestServiceDiscoveryRegistrySubscribe"
+"Test":"TestServiceDiscoveryRegistryUnRegisterServicePartialFailSyncsMetadata"
+"Test":"TestServiceDiscoveryRegistryUnRegisterSyncsBulkMetadataCleanup"
+"Test":"TestServiceDiscoveryRegistryUnRegisterWithoutTrackedInstancesReconcilesMetadata"
+"Test":"TestServiceDiscoveryRegistryUnRegister_AllSuccess"
+"Test":"TestServiceDiscoveryRegistryUnRegister_Concurrent"
+"Test":"TestServiceDiscoveryRegistryUnRegister_NoInstances"
+"Test":"TestServiceDiscoveryRegistryUnRegister_PartialFail"
+"Test":"TestServiceDiscoveryRegistryUnSubscribe"
+"Test":"TestServiceDiscoveryRegistryUnSubscribeKeepsMetadataOnRemoveFailure"
+"Test":"TestServiceInfoGetMatchKey"
+"Test":"TestServiceInfoGetMethods"
+"Test":"TestServiceInfoGetParams"
+"Test":"TestServiceInfoGetParamsIncludesEnvironment"
+"Test":"TestServiceInfoJavaClassName"
+"Test":"TestServiceInstancesChangedListenerAggregatesSameServiceAcrossRevisions"
+"Test":"TestServiceInstancesChangedListenerRefreshesAndClearsEnvironmentWhenRevisionIsUnchanged"
+"Test":"TestServiceInstancesChangedListenerRefreshesURLsOnProviderRemoveAndRestart"
+"Test":"TestServiceInstancesChangedListenerSkipsNilMetadataWithoutPanic"
+"Test":"TestWithAddressProtocolParsing"
+"Test":"Test_buildMetadataServiceURL"
+"Test":"Test_buildMetadataServiceURL/no_protocol"
+"Test":"Test_buildMetadataServiceURL/normal"
+"Test":"Test_getMetadataServiceUrlParams"
+"Test":"Test_getMetadataServiceUrlParams/normal"
+"Test":"Test_getMetadataServiceUrlParams/wrong_format"
+"Test":"Test_serviceExporterExport"
+"Test":"Test_serviceExporterExport/get_methods_error"
+"Test":"Test_serviceExporterExport/normal"
+"Test":"Test_serviceExporterExport/port_==_0"
+Updated 3 paths from 8f9748f9
+SWE-rebench parser: parse_log_gotest
+SWE-rebench results:
+PASSED

@@ -1,0 +1,1135 @@
+{
+  "schema_version": "ATIF-v1.7",
+  "session_id": "01a2663a-5f63-744e-921e-61b8fa7d7d4a",
+  "agent": {
+    "name": "pi",
+    "version": "1.9.1",
+    "model_name": "google/gemini-3.5-flash-lite"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "timestamp": "2026-12-11T17:50:31.613Z",
+      "source": "user",
+      "message": "Removing a registered or subscribed service leaves stale local metadata\n\nAfter a successful unregister or unsubscribe operation, the corresponding provider or\nconsumer URL must no longer participate in local metadata, service matching, or revision\ncalculation. Removing one URL must preserve unrelated registrations. If the remote operation\nfails, local metadata must not be removed as though the operation succeeded.\n\n## Interface\n\nType: Function\nName: RemoveService\nPath: metadata/metadata.go\nInput: registryId string, url *common.URL\nOutput: (no return value)\nDescription: Removes a provider service URL from the local metadata for the given registry. Use this during unregister flows to keep the in-memory application-level metadata consistent with the actual exported services.\n\nType: Function\nName: RemoveSubscribeURL\nPath: metadata/metadata.go\nInput: registryId string, url *common.URL\nOutput: (no return value)\nDescription: Removes a subscribed service URL from the local metadata for the given registry. Use this during unsubscribe flows to ensure stale subscribed URLs are cleaned from the application-level metadata.",
+      "extra": {
+        "pi_event_id": "c6519089",
+        "pi_parent_id": "ffb47599"
+      }
+    },
+    {
+      "step_id": 2,
+      "timestamp": "2026-12-11T17:50:35.502Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "dfc34b35",
+        "pi_parent_id": "c6519089",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 3,
+      "timestamp": "2026-12-11T17:50:40.108Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_13661110421204826183",
+          "function_name": "read",
+          "arguments": {
+            "path": "metadata/metadata.go",
+            "limit": 500,
+            "offset": 1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_13661110421204826183",
+            "content": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *     http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\n\n// Package metadata collects and exposes information of all services for service discovery purpose.\npackage metadata\n\nimport (\n\t\"dubbo.apache.org/dubbo-go/v3/common\"\n\t\"dubbo.apache.org/dubbo-go/v3/common/constant\"\n\t\"dubbo.apache.org/dubbo-go/v3/metadata/info\"\n)\n\nvar (\n\tregistryMetadataInfo                 = make(map[string]*info.MetadataInfo)\n\tmetadataService      MetadataService = &DefaultMetadataService{metadataMap: registryMetadataInfo}\n)\n\nfunc GetMetadataService() MetadataService {\n\treturn metadataService\n}\n\nfunc GetMetadataInfo(registryId string) *info.MetadataInfo {\n\treturn registryMetadataInfo[registryId]\n}\n\nfunc AddService(registryId string, url *common.URL) {\n\tif _, exist := registryMetadataInfo[registryId]; !exist {\n\t\tregistryMetadataInfo[registryId] = info.NewMetadataInfo(\n\t\t\turl.GetParam(constant.ApplicationKey, \"\"),\n\t\t\turl.GetParam(constant.ApplicationTagKey, \"\"),\n\t\t)\n\t}\n\tregistryMetadataInfo[registryId].AddService(url)\n}\n\nfunc AddSubscribeURL(registryId string, url *common.URL) {\n\tif _, exist := registryMetadataInfo[registryId]; !exist {\n\t\tregistryMetadataInfo[registryId] = info.NewMetadataInfo(\n\t\t\turl.GetParam(constant.ApplicationKey, \"\"),\n\t\t\turl.GetParam(constant.ApplicationTagKey, \"\"),\n\t\t)\n\t}\n\tregistryMetadataInfo[registryId].AddSubscribeURL(url)\n}",
+            "extra": {
+              "tool_name": "read",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1541,
+        "completion_tokens": 349,
+        "cached_tokens": 0,
+        "cost_usd": 0.0013348,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 321,
+          "pi_total_tokens": 1890
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "b32176f5",
+        "pi_parent_id": "7e49afa0",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "7Tcca9npOofAvdIP8_Sq-Ao",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 4,
+      "timestamp": "2026-12-11T17:50:48.382Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_1004832371061456923",
+          "function_name": "bash",
+          "arguments": {
+            "command": "find metadata -name \"*.go\"",
+            "timeout": 30
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_1004832371061456923",
+            "content": "metadata/info/metadata_info_test.go\nmetadata/info/metadata_info.go\nmetadata/report_instance.go\nmetadata/options.go\nmetadata/client.go\nmetadata/report_instance_test.go\nmetadata/metadata_service_test.go\nmetadata/mapping/metadata/service_name_mapping_test.go\nmetadata/mapping/metadata/service_name_mapping.go\nmetadata/mapping/service_name_mapping.go\nmetadata/metadata.go\nmetadata/report/etcd/report.go\nmetadata/report/etcd/report_test.go\nmetadata/report/zookeeper/listener.go\nmetadata/report/zookeeper/listener_test.go\nmetadata/report/zookeeper/report.go\nmetadata/report/zookeeper/report_test.go\nmetadata/report/report.go\nmetadata/report/nacos/report.go\nmetadata/report/nacos/report_test.go\nmetadata/report/report_factory.go\nmetadata/client_test.go\nmetadata/options_test.go\nmetadata/metadata_service.go\nmetadata/triple_api/proto/metadata_service_v2.pb.go\nmetadata/triple_api/proto/metadata_service.hessian2.go\nmetadata/metadata_test.go",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 2452,
+        "completion_tokens": 71,
+        "cached_tokens": 0,
+        "cost_usd": 0.0009131,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 46,
+          "pi_total_tokens": 2523
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "93623184",
+        "pi_parent_id": "e2e6c576",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "8Dcca8TJJbie3boP2sj1SA",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 5,
+      "timestamp": "2026-12-11T17:50:56.569Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_8812761633187922495",
+          "function_name": "read",
+          "arguments": {
+            "offset": 1,
+            "path": "metadata/info/metadata_info.go",
+            "limit": 500
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_8812761633187922495",
+            "content": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *     http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\n\npackage info\n\nimport (\n\t\"net/url\"\n\t\"strconv\"\n\t\"strings\"\n)\n\nimport (\n\thessian \"github.com/apache/dubbo-go-hessian2\"\n\n\tgxset \"github.com/dubbogo/gost/container/set\"\n)\n\nimport (\n\t\"dubbo.apache.org/dubbo-go/v3/common\"\n\t\"dubbo.apache.org/dubbo-go/v3/common/constant\"\n)\n\nfunc init() {\n\thessian.RegisterPOJO(&MetadataInfo{})\n\thessian.RegisterPOJO(&ServiceInfo{})\n}\n\nvar IncludeKeys = gxset.NewSet(\n\tconstant.ApplicationKey,\n\tconstant.GroupKey,\n\tconstant.TimestampKey,\n\tconstant.SerializationKey,\n\tconstant.ClusterKey,\n\tconstant.LoadbalanceKey,\n\tconstant.PathKey,\n\tconstant.TimeoutKey,\n\tconstant.TokenKey,\n\tconstant.VersionKey,\n\tconstant.WarmupKey,\n\tconstant.WeightKey,\n\tconstant.EnvironmentKey,\n\tconstant.ReleaseKey)\n\n// MetadataInfo the metadata information of instance\ntype MetadataInfo struct {\n\tApp                   string `json:\"app,omitempty\" hessian:\"app\"`\n\tRevision              string `json:\"revision,omitempty\" hessian:\"revision\"`\n\tTag                   string\n\tServices              map[string]*ServiceInfo  `json:\"services,omitempty\" hessian:\"services\"`\n\texportedServiceURLs   map[string][]*common.URL `hessian:\"-\"` // server exported service urls\n\tsubscribedServiceURLs map[string][]*common.URL `hessian:\"-\"` // client subscribed service urls\n}\n\nfunc NewAppMetadataInfo(app string) *MetadataInfo {\n\treturn NewMetadataInfo(app, \"\")\n}\n\nfunc NewMetadataInfo(app, tag string) *MetadataInfo {\n\treturn &MetadataInfo{\n\t\tApp:                   app,\n\t\tTag:                   tag,\n\t\tServices:              make(map[string]*ServiceInfo),\n\t\texportedServiceURLs:   make(map[string][]*common.URL),\n\t\tsubscribedServiceURLs: make(map[string][]*common.URL),\n\t}\n}\n\nfunc NewMetadataInfoWithParams(app string, revision string, services map[string]*ServiceInfo) *MetadataInfo {\n\treturn &MetadataInfo{\n\t\tApp:                   app,\n\t\tRevision:              revision,\n\t\tServices:              services,\n\t\texportedServiceURLs:   make(map[string][]*common.URL),\n\t\tsubscribedServiceURLs: make(map[string][]*common.URL),\n\t}\n}\n\nfunc (info *MetadataInfo) JavaClassName() string {\n\treturn \"org.apache.dubbo.metadata.MetadataInfo\"\n}\n\n// AddService add provider service info to MetadataInfo\nfunc (info *MetadataInfo) AddService(url *common.URL) {\n\tservice := NewServiceInfoWithURL(url)\n\tinfo.Services[service.GetMatchKey()] = service\n\taddUrl(info.exportedServiceURLs, url)\n\tif info.App == \"\" {\n\t\tinfo.App = url.GetParam(constant.ApplicationKey, \"\")\n\t}\n}\n\nfunc addUrl(m map[string][]*common.URL, url *common.URL) {\n\tif _, ok := m[url.ServiceKey()]; !ok {\n\t\tm[url.ServiceKey()] = make([]*common.URL, 0)\n\t}\n\tm[url.ServiceKey()] = append(m[url.ServiceKey()], url)\n}\n\nfunc removeUrl(m map[string][]*common.URL, url *common.URL) {\n\tif urls, ok := m[url.ServiceKey()]; ok {\n\t\tfor i, u := range urls {\n\t\t\tif u == url {\n\t\t\t\tm[url.ServiceKey()] = deleteItem(urls, i)\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif len(m[url.ServiceKey()]) == 0 {\n\t\t\tdelete(m, url.ServiceKey())\n\t\t}\n\t}\n}\n\nfunc deleteItem(slice []*common.URL, index int) []*common.URL {\n\tcopy(slice[index:], slice[index+1:])\n\tslice = slice[:len(slice)-1]\n\treturn slice\n}\n\nfunc (info *MetadataInfo) RemoveService(url *common.URL) {\n\tservice := NewServiceInfoWithURL(url)\n\tdelete(info.Services, service.GetMatchKey())\n\tremoveUrl(info.exportedServiceURLs, url)\n}\n\n// AddSubscribeURL client subscribe a service url\nfunc (info *MetadataInfo) AddSubscribeURL(url *common.URL) {\n\taddUrl(info.subscribedServiceURLs, url)\n}\n\n// RemoveSubscribeURL client unsubscribe a service url\nfunc (info *MetadataInfo) RemoveSubscribeURL(url *common.URL) {\n\tremoveUrl(info.subscribedServiceURLs, url)\n}\n\nfunc (info *MetadataInfo) GetExportedServiceURLs() []*common.URL {\n\tres := make([]*common.URL, 0)\n\tfor _, urls := range info.exportedServiceURLs {\n\t\tres = append(res, urls...)\n\t}\n\treturn res\n}\n\nfunc (info *MetadataInfo) GetSubscribedURLs() []*common.URL {\n\tres := make([]*common.URL, 0)\n\tfor _, urls := range info.subscribedServiceURLs {\n\t\tres = append(res, urls...)\n\t}\n\treturn res\n}\n\n// ServiceInfo the information of service\ntype ServiceInfo struct {\n\tName     string            `json:\"name,omitempty\" hessian:\"name\"`\n\tGroup    string            `json:\"group,omitempty\" hessian:\"group\"`\n\tVersion  string            `json:\"version,omitempty\" hessian:\"version\"`\n\tProtocol string            `json:\"protocol,omitempty\" hessian:\"protocol\"`\n\tPort     int               `json:\"port,omitempty\" hessian:\"port\"`\n\tPath     string            `json:\"path,omitempty\" hessian:\"path\"`\n\tParams   map[string]string `json:\"params,omitempty\" hessian:\"params\"`\n\n\tServiceKey string      `json:\"-\" hessian:\"-\"`\n\tMatchKey   string      `json:\"-\" hessian:\"-\"`\n\tURL        *common.URL `json:\"-\" hessian:\"-\"`\n}\n\nfunc NewServiceInfoWithURL(url *common.URL) *ServiceInfo {\n\tservice := NewServiceInfo(url.Service(), url.Group(), url.Version(), url.Protocol, url.Path, nil)\n\tservice.Port, _ = strconv.Atoi(url.Port)\n\tservice.URL = url\n\t// TODO includeKeys load dynamic\n\tp := make(map[string]string, 8)\n\tfor _, keyInter := range IncludeKeys.Values() {\n\t\tkey := keyInter.(string)\n\t\tvalue := url.GetParam(key, \"\")\n\t\tif len(value) != 0 {\n\t\t\tp[key] = value\n\t\t}\n\t\tfor _, method := range url.Methods {\n\t\t\tvalue = url.GetMethodParam(method, key, \"\")\n\t\t\tif len(value) != 0 {\n\t\t\t\tp[method+\".\"+key] = value\n\t\t\t}\n\t\t}\n\t}\n\tp[constant.MethodsKey] = strings.Join(url.Methods, \",\")\n\tservice.Params = p\n\treturn service\n}\n\nfunc NewServiceInfo(name, group, version, protocol, path string, params map[string]string) *ServiceInfo {\n\tserviceKey := common.ServiceKey(name, group, version)\n\tmatchKey := common.MatchKey(serviceKey, protocol)\n\treturn &ServiceInfo{\n\t\tName:       name,\n\t\tGroup:      group,\n\t\tVersion:    version,\n\t\tProtocol:   protocol,\n\t\tPath:       strings.TrimPrefix(path, \"/\"),\n\t\tParams:     params,\n\t\tServiceKey: serviceKey,\n\t\tMatchKey:   matchKey,\n\t}\n}\n\nfunc (si *ServiceInfo) JavaClassName() string {\n\treturn \"org.apache.dubbo.metadata.MetadataInfo$ServiceInfo\"\n}\n\nfunc (si *ServiceInfo) GetMethods() []string {\n\ts := si.Params[constant.MethodsKey]\n\treturn strings.Split(s, \",\")\n}\n\nfunc (si *ServiceInfo) GetParams() url.Values {\n\tv := url.Values{}\n\tmethods := gxset.NewSet()\n\tif methodNames, ok := si.Params[constant.MethodsKey]; ok {\n\t\tfor _, method := range strings.Split(methodNames, \",\") {\n\t\t\tmethods.Add(method)\n\t\t}\n\t}\n\tfor k, p := range si.Params {\n\t\tms := strings.Index(k, \".\")\n\t\tif ms > 0 && methods.Contains(k[0:ms]) {\n\t\t\tv.Set(\"methods.\"+k, p)\n\t\t} else {\n\t\t\tv.Set(k, p)\n\t\t}\n\t}\n\treturn v\n}\n\nfunc (si *ServiceInfo) GetMatchKey() string {\n\tif si.MatchKey != \"\" {\n\t\treturn si.MatchKey\n\t}\n\tserviceKey := si.GetServiceKey()\n\tsi.MatchKey = common.MatchKey(serviceKey, si.Protocol)\n\treturn si.MatchKey\n}\n\nfunc (si *ServiceInfo) GetServiceKey() string {\n\tif si.ServiceKey != \"\" {\n\t\treturn si.ServiceKey\n\t}\n\tsi.ServiceKey = common.ServiceKey(si.Name, si.Group, si.Version)\n\treturn si.ServiceKey\n}",
+            "extra": {
+              "tool_name": "read",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 2827,
+        "completion_tokens": 94,
+        "cached_tokens": 0,
+        "cost_usd": 0.0010831,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 62,
+          "pi_total_tokens": 2921
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "1dfbc302",
+        "pi_parent_id": "3ceea1b1",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "-Tcca7_oJN_yvdIP4N2B2QE",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 6,
+      "timestamp": "2026-12-11T17:50:59.329Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_7950869716842868402",
+          "function_name": "bash",
+          "arguments": {
+            "timeout": 30,
+            "command": "git grep -n \"AddService\""
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_7950869716842868402",
+            "content": "config/provider_config.go:241:func (pcb *ProviderConfigBuilder) AddService(serviceID string, serviceConfig *ServiceConfig) *ProviderConfigBuilder {\nconfig/provider_config_test.go:76:\t\tAddService(\"HelloService\", &ServiceConfig{}).\nmetadata/info/metadata_info.go:96:// AddService add provider service info to MetadataInfo\nmetadata/info/metadata_info.go:97:func (info *MetadataInfo) AddService(url *common.URL) {\nmetadata/info/metadata_info_test.go:52:func TestMetadataInfoAddService(t *testing.T) {\nmetadata/info/metadata_info_test.go:60:\tmetadataInfo.AddService(url)\nmetadata/metadata.go:40:func AddService(registryId string, url *common.URL) {\nmetadata/metadata.go:47:\tregistryMetadataInfo[registryId].AddService(url)\nmetadata/metadata_service_test.go:46:\tmetadataInfo.AddService(url)\nmetadata/metadata_test.go:34:func TestAddService(t *testing.T) {\nmetadata/metadata_test.go:57:\t\t\tAddService(tt.args.registryId, tt.args.url)\nregistry/servicediscovery/service_discovery_registry.go:236:\t\tmetadata.AddService(id, url)",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 5312,
+        "completion_tokens": 508,
+        "cached_tokens": 0,
+        "cost_usd": 0.0028636,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 482,
+          "pi_total_tokens": 5820
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "8e39518d",
+        "pi_parent_id": "cfd24dcb",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "ATgca_KKFbW8kdUPksLEsAk",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 7,
+      "timestamp": "2026-12-11T17:51:02.708Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_15856874172411233037",
+          "function_name": "bash",
+          "arguments": {
+            "timeout": 30,
+            "command": "git grep -n \"AddSubscribeURL\""
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_15856874172411233037",
+            "content": "metadata/info/metadata_info.go:139:// AddSubscribeURL client subscribe a service url\nmetadata/info/metadata_info.go:140:func (info *MetadataInfo) AddSubscribeURL(url *common.URL) {\nmetadata/info/metadata_info_test.go:88:func TestMetadataInfoAddSubscribeURL(t *testing.T) {\nmetadata/info/metadata_info_test.go:90:\tinfo.AddSubscribeURL(serviceUrl)\nmetadata/metadata.go:50:func AddSubscribeURL(registryId string, url *common.URL) {\nmetadata/metadata.go:57:\tregistryMetadataInfo[registryId].AddSubscribeURL(url)\nmetadata/metadata_service_test.go:47:\tmetadataInfo.AddSubscribeURL(url)\nmetadata/metadata_test.go:67:func TestAddSubscribeURL(t *testing.T) {\nmetadata/metadata_test.go:90:\t\t\tAddSubscribeURL(tt.args.registryId, tt.args.url)\nregistry/servicediscovery/service_discovery_registry.go:257:\t\tmetadata.AddSubscribeURL(id, url)",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 6160,
+        "completion_tokens": 51,
+        "cached_tokens": 4035,
+        "cost_usd": 0.00088605,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 24,
+          "pi_total_tokens": 6211
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "756389ce",
+        "pi_parent_id": "d4e6be1a",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "BDgca8OaOp6kxN8PzJ7q6QE",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 8,
+      "timestamp": "2026-12-11T17:51:04.358Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "7eb51abc",
+        "pi_parent_id": "23edfa9a",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 9,
+      "timestamp": "2026-12-11T17:51:09.261Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_8028941374511304083",
+          "function_name": "read",
+          "arguments": {
+            "limit": 100,
+            "path": "registry/servicediscovery/service_discovery_registry.go",
+            "offset": 200
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_8028941374511304083",
+            "content": "for _, s := range splitServices {\n\t\tif len(s) != 0 {\n\t\t\tset.Add(s)\n\t\t}\n\t}\n\treturn set\n}\n\nfunc (s *serviceDiscoveryRegistry) GetServiceDiscovery() registry.ServiceDiscovery {\n\treturn s.serviceDiscovery\n}\n\nfunc (s *serviceDiscoveryRegistry) GetURL() *common.URL {\n\treturn s.url\n}\n\nfunc (s *serviceDiscoveryRegistry) IsAvailable() bool {\n\tif s.serviceDiscovery.GetServices() == nil {\n\t\treturn false\n\t}\n\treturn len(s.serviceDiscovery.GetServices().Values()) > 0\n}\n\nfunc (s *serviceDiscoveryRegistry) Destroy() {\n\terr := s.serviceDiscovery.Destroy()\n\tif err != nil {\n\t\tlogger.Errorf(\"[Registry][ServiceDiscovery] destroy serviceDiscovery catch error, err=%s\", err.Error())\n\t}\n}\n\nfunc (s *serviceDiscoveryRegistry) Register(url *common.URL) error {\n\tif !shouldRegister(url) {\n\t\treturn nil\n\t}\n\tcommon.HandleRegisterIPAndPort(url)\n\tif id, exist := s.url.GetNonDefaultParam(constant.RegistryIdKey); exist {\n\t\tmetadata.AddService(id, url)\n\t}\n\tmetrics.Publish(metricsRegistry.NewServerRegisterEvent(true, time.Now()))\n\treturn s.serviceNameMapping.Map(url)\n}\n\nfunc shouldRegister(url *common.URL) bool {\n\tside := url.GetParam(constant.SideKey, \"\")\n\tif side == constant.SideProvider {\n\t\treturn true\n\t}\n\tlogger.Debugf(\"[Registry][ServiceDiscovery] the URL should not be register, url=%s\", url.String())\n\treturn false\n}\n\nfunc (s *serviceDiscoveryRegistry) Subscribe(url *common.URL, notify registry.NotifyListener) error {\n\tif !shouldSubscribe(url) {\n\t\tlogger.Infof(\"[Registry][ServiceDiscovery] service %s is set to not subscribe to instances\", url.ServiceKey())\n\t\treturn nil\n\t}\n\tif id, exist := s.url.GetNonDefaultParam(constant.RegistryIdKey); exist {\n\t\tmetadata.AddSubscribeURL(id, url)\n\t}\n\tmappingListener := NewMappingListener(s.url, url, parseServices(url.GetParam(constant.ProvidedBy, \"\")), notify)\n\tservices := s.getServices(url, mappingListener)\n\tif services.Empty() {\n\t\tlogger.Infof(\"[Registry][ServiceDiscovery] should has at least one way to know which services this interface belongs to,\"+\n\t\t\t\" either specify 'provided-by' for reference or enable metadata-report center subscription url:%s\", url.String())\n\t} else {\n\t\tlogger.Infof(\"[Registry][ServiceDiscovery] find initial mapping applications %q for service %s\", services, url.ServiceKey())\n\t\t// first notify\n\t\terr := mappingListener.OnEvent(registry.NewServiceMappingChangedEvent(url.ServiceKey(), services))\n\t\tif err != nil {\n\t\t\tlogger.Errorf(\"[Registry][ServiceDiscovery] ServiceInstancesChangedListenerImpl handle error, err=%v\", err)\n\t\t}\n\t}\n\treturn nil\n}\n\nfunc (s *serviceDiscoveryRegistry) SubscribeURL(url *common.URL, notify registry.NotifyListener, services *gxset.HashSet) {\n\t// FIXME ServiceNames.String() is not good\n\tvar err error\n\tserviceNamesKey := services.String()\n\tprotocol := constant.TriProtocol // consume \"tri\" protocol by default, other protocols need to be specified on reference/consumer explicitly\n\tif url.Protocol != \"\" {\n\t\tprotocol = url.Protocol\n\t}\n\tprotocolServiceKey := url.ServiceKey() + \":\" + protocol\n\tlistener := s.serviceListeners[serviceNamesKey]\n\tif listener == nil {\n\t\tlistener = NewServiceInstancesChangedListener(url.GetParam(constant.ApplicationKey, \"\"), services)\n\t\tfor _, serviceNameTmp := range services.Values() {\n\t\t\tserviceName := serviceNameTmp.(string)\n\t\t\tinstances := s.serviceDiscovery.GetInstances(serviceName)\n\t\t\tlogger.Infof(\"[Registry][ServiceDiscovery] synchronized instance notification on application %s subscription, instance list size %s\", serviceName, len(instances))\n\t\t\terr = listener.OnEvent(&registry.ServiceInstancesChangedEvent{\n\t\t\t\tServiceName: serviceName,\n\t\t\t\tInstances:   instances,\n\t\t\t})\n\t\t\tif err != nil {\n\t\t\t\tlogger.Warnf(\"[Registry][ServiceDiscovery] ServiceInstancesChangedListenerImpl handle error, err=%v\", err)\n\t\t\t}\n\t\t}\n\t}\n\n[65 more lines in file. Use offset=300 to continue.]",
+            "extra": {
+              "tool_name": "read",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 6495,
+        "completion_tokens": 95,
+        "cached_tokens": 0,
+        "cost_usd": 0.002186,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 56,
+          "pi_total_tokens": 6590
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "9be8edfd",
+        "pi_parent_id": "6faa6ee5",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "Czgca7S3Cb6e28oP-JLE-A0",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 10,
+      "timestamp": "2026-12-11T17:51:12.443Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_5845902308676620005",
+          "function_name": "bash",
+          "arguments": {
+            "command": "git grep -n \"Unregister\"",
+            "timeout": 30
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_5845902308676620005",
+            "content": "common/extension/filter.go:63:// UnregisterFilter removes the filter extension with @name\ncommon/extension/filter.go:65:func UnregisterFilter(name string) {\ncommon/extension/filter.go:66:\tfilters.Unregister(name)\ncommon/extension/filter.go:69:// UnregisterRejectedExecutionHandler removes the RejectedExecutionHandler with @name\ncommon/extension/filter.go:70:func UnregisterRejectedExecutionHandler(name string) {\ncommon/extension/filter.go:71:\trejectedExecutionHandler.Unregister(name)\ncommon/extension/graceful_shutdown.go:103:// UnregisterGracefulShutdownCallback removes a protocol graceful shutdown callback by name.\ncommon/extension/graceful_shutdown.go:104:func UnregisterGracefulShutdownCallback(name string) {\ncommon/extension/graceful_shutdown_test.go:28:\t\tUnregisterGracefulShutdownCallback(\"snapshot-test\")\ncommon/extension/loadbalance.go:37:// UnregisterLoadbalance removes the loadbalance extension with @name\ncommon/extension/loadbalance.go:38:func UnregisterLoadbalance(name string) {\ncommon/extension/loadbalance.go:39:\tloadbalances.Unregister(name)\ncommon/extension/memory_leak_test.go:78:\t// Unregister the protocol\ncommon/extension/memory_leak_test.go:79:\tUnregisterProtocol(testName)\ncommon/extension/memory_leak_test.go:82:\tafterUnregisterCount := len(GetAllProtocolNames())\ncommon/extension/memory_leak_test.go:83:\tassert.Equal(t, initialCount, afterUnregisterCount, \"Protocol should be unregistered\")\ncommon/extension/memory_leak_test.go:112:\t// Unregister the filter\ncommon/extension/memory_leak_test.go:113:\tUnregisterFilter(testName)\ncommon/extension/memory_leak_test.go:116:\tafterUnregisterCount := len(GetAllFilterNames())\ncommon/extension/memory_leak_test.go:117:\tassert.Equal(t, initialCount, afterUnregisterCount, \"Filter should be unregistered\")\ncommon/extension/memory_leak_test.go:146:\t// Unregister the loadbalance\ncommon/extension/memory_leak_test.go:147:\tUnregisterLoadbalance(testName)\ncommon/extension/memory_leak_test.go:150:\tafterUnregisterCount := len(GetAllLoadbalanceNames())\ncommon/extension/memory_leak_test.go:151:\tassert.Equal(t, initialCount, afterUnregisterCount, \"LoadBalance should be unregistered\")\ncommon/extension/protocol.go:36:// UnregisterProtocol removes the protocol extension with @name\ncommon/extension/protocol.go:38:func UnregisterProtocol(name string) {\ncommon/extension/protocol.go:39:\tprotocols.Unregister(name)\ncommon/extension/registry_type.go:61:func (r *Registry[T]) Unregister(name string) {\ncommon/extension/registry_type_test.go:56:\tr.Unregister(\"a\")\ncommon/extension/registry_type_test.go:78:\t\t\t\tr.Unregister(key)\ncommon/rpc_service_test.go:660:\t// Unregister the only service\ngraceful_shutdown/closing_handler.go:40:\tUnregister(serviceKey string, remover clusterdirectory.ClosingInstanceRemover)\ngraceful_shutdown/closing_registry.go:90:func (r *closingDirectoryRegistry) Unregister(serviceKey string, remover clusterdirectory.ClosingInstanceRemover) {\ngraceful_shutdown/closing_registry_test.go:38:func TestClosingDirectoryRegistryRegisterFindAndUnregister(t *testing.T) {\ngraceful_shutdown/closing_registry_test.go:49:\tregistry.Unregister(\"org.apache.dubbo-go.TestService:1.0.0\", remover1)\ngraceful_shutdown/closing_registry_test.go:53:\tregistry.Unregister(\"org.apache.dubbo-go.TestService:1.0.0\", remover2)\ngraceful_shutdown/shutdown.go:243:\tif unregisterer, ok := registryProtocol.(protocolbase.RegistryUnregisterer); ok {\ngraceful_shutdown/shutdown.go:244:\t\tunregisterer.UnregisterRegistries()\ngraceful_shutdown/shutdown_test.go:76:func (p *testRegistryProtocol) UnregisterRegistries() {\ngraceful_shutdown/shutdown_test.go:148:\textension.UnregisterFilter(constant.GracefulShutdownConsumerFilterKey)\ngraceful_shutdown/shutdown_test.go:149:\textension.UnregisterFilter(constant.GracefulShutdownProviderFilterKey)\ngraceful_shutdown/shutdown_test.go:161:\textension.UnregisterFilter(constant.GracefulShutdownProviderFilterKey)\ngraceful_shutdown/shutdown_test.go:163:\t\textension.UnregisterFilter(constant.GracefulShutdownConsumerFilterKey)\ngraceful_shutdown/shutdown_test.go:184:\t\textension.UnregisterGracefulShutdownCallback(callbackName)\ngraceful_shutdown/shutdown_test.go:369:\t\textension.UnregisterGracefulShutdownCallback(firstName)\ngraceful_shutdown/shutdown_test.go:370:\t\textension.UnregisterGracefulShutdownCallback(secondName)\ngraceful_shutdown/shutdown_test.go:402:\t\textension.UnregisterGracefulShutdownCallback(name)\ngraceful_shutdown/shutdown_test.go:431:\t\textension.UnregisterGracefulShutdownCallback(firstName)\ngraceful_shutdown/shutdown_test.go:432:\t\textension.UnregisterGracefulShutdownCallback(secondName)\ngraceful_shutdown/shutdown_test.go:508:\t\textension.UnregisterProtocol(constant.RegistryProtocol)\ngraceful_shutdown/shutdown_test.go:516:\t\textension.UnregisterProtocol(testProtocolName)\ngraceful_shutdown/shutdown_test.go:525:\t\textension.UnregisterGracefulShutdownCallback(testProtocolName)\ngraceful_shutdown/shutdown_test.go:545:func TestUnregisterRegistriesSkipsMissingRegistryProtocol(t *testing.T) {\ngraceful_shutdown/shutdown_test.go:547:\textension.UnregisterProtocol(constant.RegistryProtocol)\ngraceful_shutdown/shutdown_test.go:559:func TestUnregisterRegistriesPrefersUnregisterOnlyCapability(t *testing.T) {\ngraceful_shutdown/shutdown_test.go:566:\t\textension.UnregisterProtocol(constant.RegistryProtocol)\ngraceful_shutdown/shutdown_test.go:588:func TestUnregisterRegistriesFallsBackToDestroy(t *testing.T) {\ngraceful_shutdown/shutdown_test.go:595:\t\textension.UnregisterProtocol(constant.RegistryProtocol)\nprotocol/base/base_protocol.go:38:// RegistryUnregisterer is an optional protocol capability used during graceful shutdown.\nprotocol/base/base_protocol.go:41:type RegistryUnregisterer interface {\nprotocol/base/base_protocol.go:42:\tUnregisterRegistries()\nprotocol/jsonrpc/server_test.go:63:\t\t\"Path\":         \"com.example.UnregisteredService\",\nprotocol/jsonrpc/server_test.go:67:\tbody := []byte(`{\"jsonrpc\":\"2.0\",\"method\":\"com.example.UnregisteredService.SayHello\",\"id\":1}`)\nregistry/base_registry.go:66:// DoUnregister method does the unregister job.\nregistry/base_registry.go:84:\tDoUnregister(string, string) error\nregistry/base_registry.go:203:\treturn r.processURL(c, r.facadeBasedRegistry.DoUnregister, nil)\nregistry/directory/directory.go:749:\t\tgraceful_shutdown.DefaultClosingDirectoryRegistry().Unregister(dir.closingServiceKey(), dir)\nregistry/etcdv3/registry.go:112:// DoUnregister is not supported in etcdV3Registry.\nregistry/etcdv3/registry.go:113:func (r *etcdV3Registry) DoUnregister(root string, node string) error {\nregistry/etcdv3/registry.go:114:\treturn perrors.New(\"DoUnregister is not support in etcdV3Registry\")\nregistry/etcdv3/registry_test.go:100:func Test_etcdV3Registry_DoUnregister(t *testing.T) {\nregistry/etcdv3/registry_test.go:115:\t\t\tif err := r.DoUnregister(tt.args.root, tt.args.node); (err != nil) != tt.wantErr {\nregistry/etcdv3/registry_test.go:116:\t\t\t\tt.Errorf(\"DoUnregister() error = %v, wantErr %v\", err, tt.wantErr)\nregistry/etcdv3/service_discovery.go:121:// Unregister will unregister this instance from registry\nregistry/etcdv3/service_discovery.go:122:func (e *etcdV3ServiceDiscovery) Unregister(instance registry.ServiceInstance) error {\nregistry/etcdv3/service_discovery_test.go:91:\terr = sd.Unregister(ins)\nregistry/exposed_tmp/exposed.go:65:// UnregisterServiceInstance unregisters the current service instance from all service discovery registries.\nregistry/exposed_tmp/exposed.go:66:func UnregisterServiceInstance() error {\nregistry/nacos/service_discovery.go:83:\t\terr := n.Unregister(inst)\nregistry/nacos/service_discovery.go:132:\terr := n.Unregister(instance)\nregistry/nacos/service_discovery.go:139:// Unregister will unregister the instance\nregistry/nacos/service_discovery.go:140:func (n *nacosServiceDiscovery) Unregister(instance registry.ServiceInstance) error {\nregistry/nacos/service_discovery_test.go:170:\terr = sd.Unregister(ins)\nregistry/polaris/service_discovery.go:107:\t\terr := polaris.Unregister(inst.instance)\nregistry/polaris/service_discovery.go:145:\terr := polaris.Unregister(instance)\nregistry/polaris/service_discovery.go:153:// Unregister do Unregister for ServiceInstance\nregistry/polaris/service_discovery.go:154:func (polaris *polarisServiceDiscovery) Unregister(instance registry.ServiceInstance) error {\nregistry/protocol/protocol.go:530:// UnregisterRegistries only unregisters exported services from registries during graceful shutdown.\nregistry/protocol/protocol.go:532:func (proto *registryProtocol) UnregisterRegistries() {\nregistry/registry.go:38:\t// 2. Unregister according to the full url match.\nregistry/service_discovery.go:45:\t// Unregister will unregister this instance from registry\nregistry/service_discovery.go:46:\tUnregister(instance ServiceInstance) error\nregistry/servicediscovery/service_discovery_registry.go:152:\t\tif err := s.serviceDiscovery.Unregister(v); err != nil {\nregistry/servicediscovery/service_discovery_registry_test.go:181:\t// for Unregister tests\nregistry/servicediscovery/service_discovery_registry_test.go:195:func (m *mockServiceDiscovery) Unregister(inst registry.ServiceInstance) error {\nregistry/servicediscovery/service_discovery_registry_test.go:346:\t// verify Unregister called for each instance\nregistry/servicediscovery/service_discovery_registry_test.go:420:\t// should not call Unregister\nregistry/zookeeper/registry.go:136:func (r *zkRegistry) DoUnregister(root string, node string) error {\nregistry/zookeeper/service_discovery.go:153:// Unregister will unregister the instance in zookeeper\nregistry/zookeeper/service_discovery.go:154:func (zksd *zookeeperServiceDiscovery) Unregister(instance registry.ServiceInstance) error {\nregistry/zookeeper/service_discovery.go:156:\treturn zksd.csd.UnregisterService(cris)\nremoting/zookeeper/curator_discovery/service_discovery.go:169:// UnregisterService un-register service in zookeeper and delete service in cache\nremoting/zookeeper/curator_discovery/service_discovery.go:170:func (sd *ServiceDiscovery) UnregisterService(instance *ServiceInstance) error {\nremoting/zookeeper/curator_discovery/service_discovery_test.go:183:func TestServiceDiscoveryUnregisterService(t *testing.T) {\nremoting/zookeeper/curator_discovery/service_discovery_test.go:186:\terr := sd.UnregisterService(&ServiceInstance{Name: testServiceName, ID: \"non-existent\"})\nserver/server.go:435:\t\tif err := exposed_tmp.UnregisterServiceInstance(); err != nil {\nserver/server_test.go:262:\t\t\textension.UnregisterProtocol(\"dubbo\")\nserver/server_test.go:265:\t\t\textension.UnregisterProtocol(constant.RegistryKey)\nserver/server_test.go:300:\t\t\textension.UnregisterProtocol(constant.TriProtocol)\nserver/server_test.go:303:\t\t\textension.UnregisterProtocol(constant.RegistryKey)",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 7660,
+        "completion_tokens": 70,
+        "cached_tokens": 4036,
+        "cost_usd": 0.00138328,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 44,
+          "pi_total_tokens": 7730
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "a7547ca9",
+        "pi_parent_id": "9e7e419a",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "Djgca9eEBbGnkdUP_f3FuQk",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 11,
+      "timestamp": "2026-12-11T17:51:14.998Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_16121895508903501469",
+          "function_name": "read",
+          "arguments": {
+            "path": "registry/servicediscovery/service_discovery_registry.go",
+            "offset": 120,
+            "limit": 100
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_16121895508903501469",
+            "content": "params[constant.EnvironmentKey] = environment\n\t}\n\tport, err := strconv.Atoi(url.Port)\n\tif err != nil {\n\t\tlogger.Warnf(\"[Registry][ServiceDiscovery] parse port %s failed, err=%v\", url.Port, err)\n\t}\n\tinstance := &registry.DefaultServiceInstance{\n\t\tID:              url.Address(),\n\t\tHost:            url.Ip,\n\t\tPort:            port,\n\t\tServiceName:     meta.App,\n\t\tEnable:          true,\n\t\tHealthy:         true,\n\t\tMetadata:        params,\n\t\tServiceMetadata: meta,\n\t\tTag:             meta.Tag,\n\t}\n\tfor _, cus := range extension.GetCustomizers() {\n\t\tcus.Customize(instance)\n\t}\n\treturn instance\n}\n\nfunc (s *serviceDiscoveryRegistry) UnRegisterService() error {\n\ts.lock.Lock()\n\tkeep := s.instances[:0]\n\torigin := s.instances[:]\n\ts.lock.Unlock()\n\n\tvar errs []error\n\n\tfor _, v := range origin {\n\t\tif err := s.serviceDiscovery.Unregister(v); err != nil {\n\t\t\t// fail to unregister\n\t\t\tkeep = append(keep, v)\n\t\t\terrs = append(errs, err)\n\t\t}\n\t}\n\n\ts.lock.Lock()\n\ts.instances = keep\n\ts.lock.Unlock()\n\treturn errors.Join(errs...)\n}\n\nfunc (s *serviceDiscoveryRegistry) UnRegister(url *common.URL) error {\n\tif !shouldRegister(url) {\n\t\treturn nil\n\t}\n\treturn s.UnRegisterService()\n}\n\nfunc (s *serviceDiscoveryRegistry) UnSubscribe(url *common.URL, listener registry.NotifyListener) error {\n\tif !shouldSubscribe(url) {\n\t\treturn nil\n\t}\n\tservices := s.getServices(url, nil)\n\tif services == nil {\n\t\treturn nil\n\t}\n\t// FIXME ServiceNames.String() is not good\n\tserviceNamesKey := services.String()\n\tl := s.serviceListeners[serviceNamesKey]\n\tif l != nil {\n\t\tl.RemoveListener(url.ServiceKey())\n\t}\n\ts.stopListen(url)\n\terr := s.serviceNameMapping.Remove(url)\n\tif err != nil {\n\t\treturn err\n\t}\n\treturn nil\n}\n\nfunc parseServices(literalServices string) *gxset.HashSet {\n\tset := gxset.NewSet()\n\tif len(literalServices) == 0 {\n\t\treturn set\n\t}\n\tsplitServices := strings.Split(literalServices, \",\")\n\tfor _, s := range splitServices {\n\t\tif len(s) != 0 {\n\t\t\tset.Add(s)\n\t\t}\n\t}\n\treturn set\n}\n\nfunc (s *serviceDiscoveryRegistry) GetServiceDiscovery() registry.ServiceDiscovery {\n\treturn s.serviceDiscovery\n}\n\nfunc (s *serviceDiscoveryRegistry) GetURL() *common.URL {\n\treturn s.url\n}\n\nfunc (s *serviceDiscoveryRegistry) IsAvailable() bool {\n\tif s.serviceDiscovery.GetServices() == nil {\n\t\treturn false\n\t}\n\n[145 more lines in file. Use offset=220 to continue.]",
+            "extra": {
+              "tool_name": "read",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 10996,
+        "completion_tokens": 101,
+        "cached_tokens": 6076,
+        "cost_usd": 0.00191078,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 62,
+          "pi_total_tokens": 11097
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "a4a2497c",
+        "pi_parent_id": "10385d64",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "ETgca6XTG--dkdUPp57woAc",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 12,
+      "timestamp": "2026-12-11T17:51:18.171Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_18364477952858811914",
+          "function_name": "bash",
+          "arguments": {
+            "command": "git grep -n \"UnRegister\"",
+            "timeout": 30
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_18364477952858811914",
+            "content": "common/rpc_service.go:259:// UnRegister cancels a service by @interfaceName, @protocol and @serviceId\ncommon/rpc_service.go:260:func (sm *serviceMap) UnRegister(interfaceName, protocol, serviceKey string) error {\ncommon/rpc_service_test.go:156:func TestServiceMapUnRegister(t *testing.T) {\ncommon/rpc_service_test.go:163:\terr = ServiceMap.UnRegister(\"\", \"\", ServiceKey(\"TestService\", \"\", \"v1\"))\ncommon/rpc_service_test.go:166:\terr = ServiceMap.UnRegister(\"\", \"protocol\", ServiceKey(\"TestService\", \"\", \"v1\"))\ncommon/rpc_service_test.go:169:\terr = ServiceMap.UnRegister(\"\", testProtocol, ServiceKey(\"TestService\", \"\", \"v0\"))\ncommon/rpc_service_test.go:173:\terr = ServiceMap.UnRegister(\"TestService\", testProtocol, ServiceKey(\"TestService\", \"\", \"v1\"))\ncommon/rpc_service_test.go:351:\tServiceMap.UnRegister(\"TestServiceMethods\", testProtocol, ServiceKey(\"TestServiceMethods\", \"group1\", \"v1\"))\ncommon/rpc_service_test.go:373:\tServiceMap.UnRegister(\"TestGetServiceByKey\", testProtocol, serviceKey)\ncommon/rpc_service_test.go:391:\tServiceMap.UnRegister(\"TestGetInterface\", testProtocol, ServiceKey(\"TestGetInterface\", \"\", \"v1\"))\ncommon/rpc_service_test.go:516:func TestUnRegisterInterfaceNotFound(t *testing.T) {\ncommon/rpc_service_test.go:518:\t_, err := ServiceMap.Register(\"TestUnRegisterInterface\", testProtocol, \"\", \"v1\", s)\ncommon/rpc_service_test.go:523:\tdelete(ServiceMap.interfaceMap, \"TestUnRegisterInterface\")\ncommon/rpc_service_test.go:526:\terr = ServiceMap.UnRegister(\"TestUnRegisterInterface\", testProtocol, ServiceKey(\"TestUnRegisterInterface\", \"\", \"v1\"))\ncommon/rpc_service_test.go:528:\tassert.Contains(t, err.Error(), \"no service for TestUnRegisterInterface\")\ncommon/rpc_service_test.go:532:\tdelete(ServiceMap.serviceMap[testProtocol], ServiceKey(\"TestUnRegisterInterface\", \"\", \"v1\"))\ncommon/rpc_service_test.go:643:\tServiceMap.UnRegister(\"MultiService\", testProtocol, ServiceKey(\"MultiService\", \"group1\", \"v1\"))\ncommon/rpc_service_test.go:644:\tServiceMap.UnRegister(\"MultiService\", testProtocol, ServiceKey(\"MultiService\", \"group2\", \"v1\"))\ncommon/rpc_service_test.go:647:func TestUnRegisterLastServiceInProtocol(t *testing.T) {\ncommon/rpc_service_test.go:661:\terr = ServiceMap.UnRegister(\"TestLastService\", protocol, ServiceKey(\"TestLastService\", \"\", \"v1\"))\nfilter/generic/service_filter_test.go:255:\t\t_ = common.ServiceMap.UnRegister(ivkURL.GetParam(constant.InterfaceKey, \"\"), ivkURL.Protocol, ivkURL.ServiceKey())\nmetadata/metadata_service_test.go:352:\t\t// UnRegister first otherwise will fail\nmetadata/metadata_service_test.go:353:\t\terr := common.ServiceMap.UnRegister(constant.MetadataServiceName, constant.DefaultProtocol,\nprotocol/dubbo/dubbo_exporter.go:49:\terr := common.ServiceMap.UnRegister(interfaceName, DUBBO, de.GetInvoker().GetURL().ServiceKey())\nprotocol/dubbo/hessian2/hessian_dubbo_test.go:221:\thessian.UnRegisterPOJOs(&CaseB{}, &CaseA{})\nprotocol/dubbo3/dubbo3_exporter.go:55:\terr := common.ServiceMap.UnRegister(interfaceName, tripleConstant.TRIPLE, url.ServiceKey())\nprotocol/grpc/grpc_exporter.go:49:\terr := common.ServiceMap.UnRegister(interfaceName, GRPC, gg.GetInvoker().GetURL().ServiceKey())\nprotocol/jsonrpc/jsonrpc_exporter.go:49:\terr := common.ServiceMap.UnRegister(interfaceName, JSONRPC, je.GetInvoker().GetURL().ServiceKey())\nprotocol/rest/rest_exporter.go:49:\terr := common.ServiceMap.UnRegister(interfaceName, REST, re.GetInvoker().GetURL().ServiceKey())\nprotocol/triple/triple_exporter.go:48:\t// todo: move UnRegister logic to a better place\nprotocol/triple/triple_exporter.go:49:\terr := common.ServiceMap.UnRegister(interfaceName, TRIPLE, te.GetInvoker().GetURL().ServiceKey())\nproxy/proxy_factory/invoker_test.go:69:\t\t_ = common.ServiceMap.UnRegister(interfaceName, protocol, common.ServiceKey(interfaceName, \"\", \"\"))\nregistry/base_registry.go:151:// UnRegister implement interface registry to unregister\nregistry/base_registry.go:152:func (r *BaseRegistry) UnRegister(url *common.URL) error {\nregistry/directory/directory.go:254:\t\t\tif unRegErr := dir.registry.UnRegister(urlToReg.Clone()); unRegErr != nil {\nregistry/directory/directory.go:753:\t\t\terr := dir.registry.UnRegister(registeredURL)\nregistry/directory/directory_test.go:629:func (r *blockingRegistryForSubscribeTest) UnRegister(_ *common.URL) error {\nregistry/exposed_tmp/exposed.go:76:\t\t\t\tif err := sdr.UnRegisterService(); err != nil {\nregistry/mock_registry.go:73:// UnRegister unregisters the given URL from mock registry.\nregistry/mock_registry.go:74:func (r *MockRegistry) UnRegister(conf *common.URL) error {\nregistry/nacos/registry.go:172:// UnRegister returns nil if unregister successfully. If not, returns an error.\nregistry/nacos/registry.go:173:func (nr *nacosRegistry) UnRegister(url *common.URL) error {\nregistry/nacos/registry.go:448:\t\terr := nr.UnRegister(url)\nregistry/nacos/registry_test.go:290:func TestNacosRegistryUnRegister(t *testing.T) {\nregistry/nacos/registry_test.go:335:\t\t\tif err := nr.UnRegister(tt.args.url); (err != nil) != tt.wantErr {\nregistry/nacos/registry_test.go:336:\t\t\t\tt.Errorf(\"UnRegister() error = %v, wantErr %v\", err, tt.wantErr)\nregistry/polaris/registry.go:120:// UnRegister returns nil if unregister successfully. If not, returns an error.\nregistry/polaris/registry.go:121:func (pr *polarisRegistry) UnRegister(url *common.URL) error {\nregistry/polaris/registry.go:233:\t\terr := pr.UnRegister(url)\nregistry/protocol/protocol.go:482:\t\tif err := reg.UnRegister(exporter.registerUrl); err != nil {\nregistry/protocol/protocol.go:536:\t\tif err := reg.UnRegister(exporter.registerUrl); err != nil {\nregistry/protocol/protocol_test.go:133:\tcommon.ServiceMap.UnRegister(\"org.apache.dubbo-go.mockService\", \"dubbo\", \"group/org.apache.dubbo-go.mockService:1.0.0\")\nregistry/registry.go:25:// Registry is the interface that wraps Register\u3001UnRegister\u3001Subscribe and UnSubscribe method.\nregistry/registry.go:34:\t// UnRegister is required to support the contract:\nregistry/registry.go:41:\tUnRegister(url *common.URL) error\nregistry/service_discovery.go:77:\t// UnRegisterService unregister service instance\nregistry/service_discovery.go:78:\tUnRegisterService() error\nregistry/servicediscovery/service_discovery_registry.go:143:func (s *serviceDiscoveryRegistry) UnRegisterService() error {\nregistry/servicediscovery/service_discovery_registry.go:165:func (s *serviceDiscoveryRegistry) UnRegister(url *common.URL) error {\nregistry/servicediscovery/service_discovery_registry.go:169:\treturn s.UnRegisterService()\nregistry/servicediscovery/service_discovery_registry_test.go:305:// TestServiceDiscoveryRegistryUnRegister_AllSuccess verifies UnRegisterService bulk deregister success.\nregistry/servicediscovery/service_discovery_registry_test.go:306:func TestServiceDiscoveryRegistryUnRegister_AllSuccess(t *testing.T) {\nregistry/servicediscovery/service_discovery_registry_test.go:340:\terr = sdReg.UnRegisterService()\nregistry/servicediscovery/service_discovery_registry_test.go:351:// TestServiceDiscoveryRegistryUnRegister_PartialFail verifies failed instances are kept and errors are returned.\nregistry/servicediscovery/service_discovery_registry_test.go:352:func TestServiceDiscoveryRegistryUnRegister_PartialFail(t *testing.T) {\nregistry/servicediscovery/service_discovery_registry_test.go:387:\terr = sdReg.UnRegisterService()\nregistry/servicediscovery/service_discovery_registry_test.go:399:// TestServiceDiscoveryRegistryUnRegister_NoInstances verifies UnRegisterService handles empty list.\nregistry/servicediscovery/service_discovery_registry_test.go:400:func TestServiceDiscoveryRegistryUnRegister_NoInstances(t *testing.T) {\nregistry/servicediscovery/service_discovery_registry_test.go:414:\terr = sdReg.UnRegisterService()\nregistry/servicediscovery/service_discovery_registry_test.go:425:// TestServiceDiscoveryRegistryUnRegister_Concurrent verifies UnRegisterService under concurrent access.\nregistry/servicediscovery/service_discovery_registry_test.go:426:func TestServiceDiscoveryRegistryUnRegister_Concurrent(t *testing.T) {\nregistry/servicediscovery/service_discovery_registry_test.go:467:\t\t_ = sdReg.UnRegisterService()\nregistry/servicediscovery/service_discovery_registry_test.go:511:\tassert.True(t, foundFailed, \"failed instance should be kept after UnRegisterService\")\nserver/server_test.go:127:func (r *mockServeRegistry) UnRegister(*common.URL) error {\nserver/server_test.go:147:func (r *mockServeRegistry) UnRegisterService() error {\nserver/server_test.go:205:func (r *countingServeRegistry) UnRegister(*common.URL) error {\nserver/server_test.go:231:func (r *countingServeRegistry) UnRegisterService() error {",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 11865,
+        "completion_tokens": 425,
+        "cached_tokens": 8101,
+        "cost_usd": 0.00243473,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 399,
+          "pi_total_tokens": 12290
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "ff318174",
+        "pi_parent_id": "3d1f9d6d",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "FDgca-4gu4DGzQ_j5Y7oAg",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 13,
+      "timestamp": "2026-12-11T17:51:21.041Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "reasoning_content": "**Analyzing RemoveService signature details**\n\nI am closely parsing the specific parameters of the RemoveService function, focusing on the registry identifier and the pointer to the common URL. This precise structural breakdown ensures my implementation will correctly target and excise the exact provider service endpoint requested.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_14783733580891420569",
+          "function_name": "read",
+          "arguments": {
+            "offset": 1,
+            "limit": 500,
+            "path": "metadata/metadata_test.go"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_14783733580891420569",
+            "content": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *     http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\n\npackage metadata\n\nimport (\n\t\"testing\"\n)\n\nimport (\n\t\"github.com/stretchr/testify/assert\"\n)\n\nimport (\n\t\"dubbo.apache.org/dubbo-go/v3/common\"\n\t\"dubbo.apache.org/dubbo-go/v3/common/constant\"\n\t\"dubbo.apache.org/dubbo-go/v3/metadata/info\"\n)\n\nfunc TestAddService(t *testing.T) {\n\ttype args struct {\n\t\tregistryId string\n\t\turl        *common.URL\n\t}\n\ttests := []struct {\n\t\tname string\n\t\targs args\n\t}{\n\t\t{\n\t\t\tname: \"add\",\n\t\t\targs: args{\n\t\t\t\tregistryId: \"reg1\",\n\t\t\t\turl: common.NewURLWithOptions(\n\t\t\t\t\tcommon.WithProtocol(\"dubbo\"),\n\t\t\t\t\tcommon.WithParamsValue(constant.ApplicationKey, \"dubbo\"),\n\t\t\t\t\tcommon.WithParamsValue(constant.ApplicationTagKey, \"v1\"),\n\t\t\t\t),\n\t\t\t},\n\t\t},\n\t}\n\tfor _, tt := range tests {\n\t\tt.Run(tt.name, func(t *testing.T) {\n\t\t\tAddService(tt.args.registryId, tt.args.url)\n\t\t\tassert.NotNil(t, registryMetadataInfo[tt.args.registryId])\n\t\t\tmeta := registryMetadataInfo[tt.args.registryId]\n\t\t\tmeta.App = tt.args.url.GetParam(constant.ApplicationKey, \"\")\n\t\t\tmeta.Tag = tt.args.url.GetParam(constant.ApplicationTagKey, \"\")\n\t\t\tassert.Equal(t, tt.args.url, meta.GetExportedServiceURLs()[0])\n\t\t})\n\t}\n}\n\nfunc TestAddSubscribeURL(t *testing.T) {\n\ttype args struct {\n\t\tregistryId string\n\t\turl        *common.URL\n\t}\n\ttests := []struct {\n\t\tname string\n\t\targs args\n\t}{\n\t\t{\n\t\t\tname: \"addSub\",\n\t\t\targs: args{\n\t\t\t\tregistryId: \"reg2\",\n\t\t\t\turl: common.NewURLWithOptions(\n\t\t\t\t\tcommon.WithProtocol(\"dubbo\"),\n\t\t\t\t\tcommon.WithParamsValue(constant.ApplicationKey, \"dubbo\"),\n\t\t\t\t\tcommon.WithParamsValue(constant.ApplicationTagKey, \"v1\"),\n\t\t\t\t),\n\t\t\t},\n\t\t},\n\t}\n\tfor _, tt := range tests {\n\t\tt.Run(tt.name, func(t *testing.T) {\n\t\t\tAddSubscribeURL(tt.args.registryId, tt.args.url)\n\t\t\tassert.NotNil(t, registryMetadataInfo[tt.args.registryId])\n\t\t\tmeta := registryMetadataInfo[tt.args.registryId]\n\t\t\tmeta.App = tt.args.url.GetParam(constant.ApplicationKey, \"\")\n\t\t\tmeta.Tag = tt.args.url.GetParam(constant.ApplicationTagKey, \"\")\n\t\t\tassert.Equal(t, tt.args.url, meta.GetSubscribedURLs()[0])\n\t\t})\n\t}\n}\n\nfunc TestGetMetadataInfo(t *testing.T) {\n\ttype args struct {\n\t\tregistryId string\n\t}\n\ttests := []struct {\n\t\tname string\n\t\targs args\n\t\twant *info.MetadataInfo\n\t}{\n\t\t{\n\t\t\tname: \"get\",\n\t\t\targs: args{\n\t\t\t\tregistryId: \"reg3\",\n\t\t\t},\n\t\t\twant: info.NewMetadataInfo(\"dubbo\", \"v2\"),\n\t\t},\n\t}\n\tfor _, tt := range tests {\n\t\tt.Run(tt.name, func(t *testing.T) {\n\t\t\tregistryMetadataInfo[tt.args.registryId] = tt.want\n\t\t\tassert.Equalf(t, tt.want, GetMetadataInfo(tt.args.registryId), \"GetMetadataInfo(%v)\", tt.args.registryId)\n\t\t})\n\t}\n}\n\nfunc TestGetMetadataService(t *testing.T) {\n\ttests := []struct {\n\t\tname string\n\t\twant MetadataService\n\t}{\n\t\t{\n\t\t\tname: \"getMetadataService\",\n\t\t\twant: metadataService,\n\t\t},\n\t}\n\tfor _, tt := range tests {\n\t\tt.Run(tt.name, func(t *testing.T) {\n\t\t\tassert.Equalf(t, tt.want, GetMetadataService(), \"GetMetadataService()\")\n\t\t})\n\t}\n}",
+            "extra": {
+              "tool_name": "read",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 14976,
+        "completion_tokens": 304,
+        "cached_tokens": 6086,
+        "cost_usd": 0.0036095799999999994,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 274,
+          "pi_total_tokens": 15280
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "0406e00d",
+        "pi_parent_id": "e9fa6d61",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "Fzgca5jjKsvqkdUP8LWo8Ak",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 14,
+      "timestamp": "2026-12-11T17:51:23.237Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "e339b1b9",
+        "pi_parent_id": "7f799a4a",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 15,
+      "timestamp": "2026-12-11T17:51:28.691Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "015de2db",
+        "pi_parent_id": "d0b3eafe",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 16,
+      "timestamp": "2026-12-11T17:51:36.048Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2023502700999498635",
+          "function_name": "bash",
+          "arguments": {
+            "command": "go test ./metadata/...",
+            "timeout": 60
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_2023502700999498635",
+            "content": "go: downloading github.com/apache/dubbo-go-hessian2 v1.12.5\ngo: downloading github.com/dubbogo/gost v1.14.3\ngo: downloading github.com/stretchr/testify v1.10.0\ngo: downloading github.com/pkg/errors v0.9.1\ngo: downloading github.com/nacos-group/nacos-sdk-go/v2 v2.2.5\ngo: downloading github.com/golang/mock v1.6.0\ngo: downloading github.com/dubbogo/go-zookeeper v1.0.4-0.20211212162352-f9d2183d89d5\ngo: downloading google.golang.org/protobuf v1.33.0\ngo: downloading golang.org/x/sync v0.20.0\ngo: downloading github.com/Workiva/go-datastructures v1.0.52\ngo: downloading github.com/google/uuid v1.3.1\ngo: downloading github.com/davecgh/go-spew v1.1.1\ngo: downloading github.com/pmezard/go-difflib v1.0.0\ngo: downloading github.com/stretchr/objx v0.5.2\ngo: downloading go.etcd.io/etcd/client/v3 v3.5.7\ngo: downloading google.golang.org/grpc v1.59.0\ngo: downloading github.com/natefinch/lumberjack v2.0.0+incompatible\n\n\nCommand timed out after 60 seconds",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": true
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 16542,
+        "completion_tokens": 568,
+        "cached_tokens": 14251,
+        "cost_usd": 0.00253483,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 545,
+          "pi_total_tokens": 17110
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "540287fe",
+        "pi_parent_id": "bfeaf8d0",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "Jjgca9nfBs3rkdUPztC_iAc",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 17,
+      "timestamp": "2026-12-11T17:52:39.091Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_4568728547127245504",
+          "function_name": "bash",
+          "arguments": {
+            "command": "go test -v ./metadata",
+            "timeout": 60
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_4568728547127245504",
+            "content": "go: downloading github.com/creasty/defaults v1.5.2\ngo: downloading go.uber.org/atomic v1.10.0\ngo: downloading github.com/dubbogo/grpc-go v1.42.10\ngo: downloading github.com/golang/protobuf v1.5.4\ngo: downloading github.com/quic-go/quic-go v0.52.0\ngo: downloading github.com/ugorji/go/codec v1.2.6\ngo: downloading golang.org/x/net v0.52.0\ngo: downloading github.com/sirupsen/logrus v1.9.4\ngo: downloading go.uber.org/zap v1.21.0\ngo: downloading github.com/RoaringBitmap/roaring v1.2.3\ngo: downloading github.com/go-playground/validator/v10 v10.12.0\ngo: downloading gopkg.in/yaml.v3 v3.0.1\ngo: downloading go.opentelemetry.io/otel/trace v1.21.0\ngo: downloading go.opentelemetry.io/otel v1.21.0\ngo: downloading go.opentelemetry.io/contrib/propagators/b3 v1.10.0\ngo: downloading go.opentelemetry.io/otel/sdk v1.21.0\ngo: downloading github.com/influxdata/tdigest v0.0.1\ngo: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20230822172742-b8732ec3820d\ngo: downloading google.golang.org/genproto v0.0.0-20230822172742-b8732ec3820d\n\n\nCommand timed out after 60 seconds",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": true
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 17515,
+        "completion_tokens": 84,
+        "cached_tokens": 14248,
+        "cost_usd": 0.0016175399999999998,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 60,
+          "pi_total_tokens": 17599
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "f28c9892",
+        "pi_parent_id": "fdac3d1f",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "ZTgca67gEYmJ28oPqpfowQE",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 18,
+      "timestamp": "2026-12-11T17:53:44.042Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2339164810262886569",
+          "function_name": "bash",
+          "arguments": {
+            "command": "go test -v ./metadata",
+            "timeout": 120
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_2339164810262886569",
+            "content": "go: downloading github.com/RoaringBitmap/roaring v1.2.3\ngo: downloading google.golang.org/genproto v0.0.0-20230822172742-b8732ec3820d\ngo: downloading github.com/quic-go/qpack v0.5.1\ngo: downloading golang.org/x/sys v0.42.0\ngo: downloading go.uber.org/multierr v1.8.0\ngo: downloading github.com/go-playground/universal-translator v0.18.1\ngo: downloading github.com/leodido/go-urn v1.2.2\ngo: downloading golang.org/x/crypto v0.49.0\n\n\nCommand timed out after 120 seconds",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": true
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 18068,
+        "completion_tokens": 95,
+        "cached_tokens": 14242,
+        "cost_usd": 0.00181256,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 70,
+          "pi_total_tokens": 18163
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "cf8b3b7d",
+        "pi_parent_id": "0f8f7c02",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "pjgca6OxOuu5kdUPwdWs8Qk",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 19,
+      "timestamp": "2026-12-11T17:55:50.760Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "d177c798",
+        "pi_parent_id": "5a68e9a0",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 20,
+      "timestamp": "2026-12-11T17:55:54.674Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2896596880334742100",
+          "function_name": "bash",
+          "arguments": {
+            "timeout": 120,
+            "command": "GOPROXY=https://proxy.golang.org,direct go test -v ./metadata"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_2896596880334742100",
+            "content": "go: downloading github.com/RoaringBitmap/roaring v1.2.3\ngo: downloading golang.org/x/crypto v0.49.0\ngo: downloading golang.org/x/text v0.35.0\ngo: downloading github.com/magiconair/properties v1.8.5\ngo: downloading github.com/go-playground/locales v0.14.1\n\n\nCommand timed out after 120 seconds",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": true
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 18369,
+        "completion_tokens": 94,
+        "cached_tokens": 16270,
+        "cost_usd": 0.0013528,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 55,
+          "pi_total_tokens": 18463
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "4ae0f3fc",
+        "pi_parent_id": "70508216",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "KTkca-yrIOnMkdUP8efk-Qk",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 21,
+      "timestamp": "2026-12-11T17:58:01.717Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "69245e97",
+        "pi_parent_id": "1c7d2333",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 22,
+      "timestamp": "2026-12-11T17:58:06.089Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_16550508853015873789",
+          "function_name": "bash",
+          "arguments": {
+            "timeout": 120,
+            "command": "go mod download"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_16550508853015873789",
+            "content": "Command timed out after 120 seconds",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": true
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 18581,
+        "completion_tokens": 54,
+        "cached_tokens": 16263,
+        "cost_usd": 0.00131829,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 32,
+          "pi_total_tokens": 18635
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "95e61861",
+        "pi_parent_id": "fcbfde11",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "rDkca_CkIZ-1kdUP7bXVkQk",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 23,
+      "timestamp": "2026-12-11T18:00:09.092Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_5294367104392385074",
+          "function_name": "bash",
+          "arguments": {
+            "command": "go env",
+            "timeout": 30
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_5294367104392385074",
+            "content": "AR='ar'\nCC='gcc'\nCGO_CFLAGS='-O2 -g'\nCGO_CPPFLAGS=''\nCGO_CXXFLAGS='-O2 -g'\nCGO_ENABLED='1'\nCGO_FFLAGS='-O2 -g'\nCGO_LDFLAGS='-O2 -g'\nCXX='g++'\nGCCGO='gccgo'\nGO111MODULE=''\nGOAMD64='v1'\nGOARCH='amd64'\nGOAUTH='netrc'\nGOBIN=''\nGOCACHE='/workspace/.cache/go-build'\nGOCACHEPROG=''\nGODEBUG=''\nGOENV='/workspace/.config/go/env'\nGOEXE=''\nGOEXPERIMENT=''\nGOFIPS140='off'\nGOFLAGS=''\nGOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build3035781974=/tmp/go-build -gno-record-gcc-switches'\nGOHOSTARCH='amd64'\nGOHOSTOS='linux'\nGOINSECURE=''\nGOMOD='/dubbo-go/go.mod'\nGOMODCACHE='/workspace/go/pkg/mod'\nGONOPROXY=''\nGONOSUMDB=''\nGOOS='linux'\nGOPATH='/workspace/go'\nGOPRIVATE=''\nGOPROXY='https://proxy.golang.org,direct'\nGOROOT='/usr/local/go'\nGOSUMDB='sum.golang.org'\nGOTELEMETRY='local'\nGOTELEMETRYDIR='/workspace/.config/go/telemetry'\nGOTMPDIR=''\nGOTOOLCHAIN='local'\nGOTOOLDIR='/usr/local/go/pkg/tool/linux_amd64'\nGOVCS=''\nGOVERSION='go1.26.4'\nGOWORK=''\nPKG_CONFIG='pkg-config'",
+            "extra": {
+              "tool_name": "bash",
+              "is_error": false
+            }
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 18655,
+        "completion_tokens": 67,
+        "cached_tokens": 16255,
+        "cost_usd": 0.00137515,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 47,
+          "pi_total_tokens": 18722
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "7dfb4841",
+        "pi_parent_id": "1f7e8d54",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": "KDoca_bZI6CFkdUPpaKF0Qs",
+        "response_model": null,
+        "stop_reason": "toolUse",
+        "raw_stop_reason": "STOP"
+      }
+    },
+    {
+      "step_id": 24,
+      "timestamp": "2026-12-11T18:00:14.058Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "d7a9e0fb",
+        "pi_parent_id": "87645c58",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 25,
+      "timestamp": "2026-12-11T18:00:18.266Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "8fce2add",
+        "pi_parent_id": "2fdad70c",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 26,
+      "timestamp": "2026-12-11T18:00:26.938Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "2e5b7fe4",
+        "pi_parent_id": "766e1ebc",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    },
+    {
+      "step_id": 27,
+      "timestamp": "2026-12-11T18:00:41.067Z",
+      "source": "agent",
+      "model_name": "google/gemini-3.5-flash-lite",
+      "message": "",
+      "metrics": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cached_tokens": 0,
+        "extra": {
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "pi_total_tokens": 0
+        }
+      },
+      "llm_call_count": 1,
+      "extra": {
+        "pi_event_id": "684543c7",
+        "pi_parent_id": "131adec9",
+        "provider": "google",
+        "api": "google-generative-ai",
+        "response_id": null,
+        "response_model": null,
+        "stop_reason": "error",
+        "raw_stop_reason": null
+      }
+    }
+  ],
+  "final_metrics": {
+    "total_prompt_tokens": 178014,
+    "total_completion_tokens": 3030,
+    "total_cached_tokens": 119863,
+    "total_cost_usd": 0.028616190000000003,
+    "total_steps": 27,
+    "extra": {
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 2579,
+      "pi_total_tokens": 181044
+    }
+  }
+}

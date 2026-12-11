@@ -1,0 +1,34 @@
+{
+    "schema_version": 1,
+    "id": "b27011cc-3183-4acf-b83b-e02d9bfc241c",
+    "started_at": "2026-12-11T19:26:16.666277",
+    "updated_at": "2026-12-11T19:27:26.839437",
+    "finished_at": "2026-12-11T19:27:26.839437",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "pi__google/gemini-3.5-flash-lite__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "apache__dubbo-go-3357__dqVcrcu"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}
