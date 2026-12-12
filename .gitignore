@@ -14,3 +14,7 @@ jobs/
 node_modules/
 traces/pi_session.jsonl
 traces/receipt_sample.txt
+jobs/
+node_modules/
+traces/pi_session.jsonl
+traces/receipt_sample.txt
