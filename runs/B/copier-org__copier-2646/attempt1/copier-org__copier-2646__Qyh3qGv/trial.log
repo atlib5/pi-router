@@ -1,0 +1,16 @@
+Skipping image OS validation for hb__a0bce4e5daa5e2f1d248171de03d56a0: docker inspect returned 1
+Running command: set -euo pipefail; NODE_V=22.24.0 && ARCH=$(uname -m | sed "s/x86_64/x64/;s/aarch64/arm64/") && for i in 1 2 3; do curl -fsSL "https://nodejs.org/dist/v$NODE_V/node-v$NODE_V-linux-$ARCH.tar.xz" -o /tmp/node.tar.xz && break || sleep 5; done && mkdir -p "$HOME/.nvm" && tar -xJf /tmp/node.tar.xz -C "$HOME/.nvm" --strip-components=1 && printf 'export PATH="$HOME/.nvm/bin:$PATH"\n' > "$HOME/.nvm/nvm.sh" && . "$HOME/.nvm/nvm.sh" && node -v && npm -v && npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest && command -v pi
+Command outputs captured
+Running command: pi_instruction_ca05b77455c4451a873f60cafb0fb5d4="$PI_INSTRUCTION_CA05B77455C4451A873F60CAFB0FB5D4"; unset PI_INSTRUCTION_CA05B77455C4451A873F60CAFB0FB5D4; . ~/.nvm/nvm.sh; mkdir -p /logs/agent/pi/sessions && { status=$(exec 3>&1; { printf "%s" "$pi_instruction_ca05b77455c4451a873f60cafb0fb5d4" | pi --print --mode json --session-dir /logs/agent/pi/sessions --model nvidia/nvidia/nemotron-3-ultra-550b-a55b 3>&- 2>&1; echo "$?" >&3; } | node -e 'const fs = require("node:fs");
+const lines = require("node:readline").createInterface({
+    input: process.stdin, crlfDelay: Infinity,
+});
+lines.on("line", line => {
+    let type;
+    try { type = JSON.parse(line)?.type; } catch { /* plain-text diagnostic */ }
+    if (type !== "message_update" && type !== "tool_execution_update") {
+        fs.writeFileSync(1, line + "\n");
+    }
+});' 3>&- > /logs/agent/pi.txt) || status=$?; if [ "$status" != 0 ]; then tail -c 8192 /logs/agent/pi.txt >&2; exit "${status:-1}"; fi; }
+Wrote Pi trajectory to jobs/2026-12-12__19-54-29/copier-org__copier-2646__Qyh3qGv/agent/trajectory.json
+Collecting main service artifacts

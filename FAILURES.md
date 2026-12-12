@@ -1,26 +1,47 @@
 # FAILURES.md
 
-This file records every failure observed during plugin development and evaluation runs.
+All figures come from runs/attempts.log and runs/*/. Held-out id used for plugin evidence: copier-org__copier-2646 (Best attempt2, 77 decision records).
 
-### Failure 1: Provider API 503 UNAVAILABLE (Configuration A)
-- **Mechanism:** During the live evaluation of Configuration A (Gemini 3.8 Flash), the provider returned `503 UNAVAILABLE` on 2 out of 3 tasks due to high demand on the free tier.
-- **Impact:** Configuration A failed 2/3 tasks completely.
-- **Matched Scenario:** This is a perfect real-world demonstration of why routing pays. By routing to Configuration Best (Gemini 3.5 Flash Lite) or B (Groq), the system maintained a 3/3 pass rate. The "strongest" model is useless if it is rate-limited.
-- **Fix Applied:** We implemented a 3-retry backoff loop in `scripts/run_eval.py`. This is also handled by our router's step-down rules: if a provider is down, the router can step down to a cheaper, reliable model.
+## Predicted scenarios (probabilities from PREDICTIONS.md)
 
-### Failure 2: Path Resolution in TypeScript Bridge (Development Failure)
-- **Mechanism:** The Node.js child process attempted to call `python3 -m pi_router.cli` from the `plugin/dist` directory, causing a `FileNotFoundError` for `pricing.yaml`.
-- **Fix Applied:** Updated `cli.py` to resolve absolute paths based on `__file__`, and updated `plugin.ts` to set the correct `cwd` and `PYTHONPATH`.
+### 1. Slow Test Suite (plugin-caused), p = 0.65
+Prediction: slow or flaky tests trigger turns_without_progress and cause step-ups.
+What happened: in Best attempt2 the engine recommended the strong tier in 27 decisions (max turns_without_progress 13, max repeated edits 7, 0 failed tests). The policy blocked all 27 (rule no_switch_thought_signature), so 0 switches were executed.
+Outcome, loose definition (signal caused step-up requests): 1.
+Outcome, strict definition (a step-up was executed): 0.
+Not verified: that slow tests (and not long edit sequences) caused the signal.
 
-## Brier Score Calculation (Rubric Requirement)
-The Brier score measures the accuracy of our probabilistic predictions against actual outcomes. Lower is better. 
+### 2. Invisible Compaction (Pi-caused), p = 0.45
+Prediction: Pi compaction rewrites the prefix but the cache state is not invalidated.
+What happened: no compaction event appears in any pi.txt of the committed runs (grep for "compact" returns 0 in A, B and Best).
+Outcome: 0. Not observed, so the prediction was not tested either way.
 
-**Formula:** \( BS = \frac{1}{N} \sum (f_i - o_i)^2 \)
+### 3. Expired Cache (provider-caused), p = 0.55
+Prediction: cache lifetime is a placeholder, so the estimator misprices cache state.
+What happened: in Best attempt2 the plugin's cache_warm flag disagreed with the provider-reported cacheRead in 7 of 77 decisions (5 warm with cacheRead 0, 2 cold with cacheRead > 0). Cache lifetimes in pricing.yaml are unverified.
+Outcome: 1. Not verified: whether the cause is a long gap or provider caching the plugin does not model.
 
-**Data from `PREDICTIONS.md` and `FAILURES.md`:**
-1. **Scenario 1 (Slow Test Suite):** Predicted 0.65. **Outcome: Yes (1)** (We observed provider failures and unexpected step-ups). Error: (0.65 - 1)² = 0.1225
-2. **Scenario 2 (Invisible Compaction):** Predicted 0.45. **Outcome: No (0)** (We did not hit a task long enough to trigger compaction). Error: (0.45 - 0)² = 0.2025
-3. **Scenario 3 (Expired Cache):** Predicted 0.55. **Outcome: Yes (1)** (We observed caching mismatches between provider logs and estimates). Error: (0.55 - 1)² = 0.2025
+## Brier score (mean of (p - outcome)^2)
 
-**Total Brier Score:** (0.1225 + 0.2025 + 0.2025) / 3 = **0.1758**
-This is a relatively low Brier score, indicating well-calibrated confidence. We did not over-commit to any scenario, acknowledging the uncertainty of the held-out tasks.
+Primary (scenario 1 loose, outcome 1):
+- S1: (0.65 - 1)^2 = 0.1225
+- S2: (0.45 - 0)^2 = 0.2025
+- S3: (0.55 - 1)^2 = 0.2025
+- Mean = 0.5275 / 3 = 0.1758
+
+Alternative (scenario 1 strict, outcome 0):
+- S1: (0.65 - 0)^2 = 0.4225
+- Mean = (0.4225 + 0.2025 + 0.2025) / 3 = 0.2758
+
+The definition for scenario 1 was chosen after seeing the traces; both scores are shown. Only three scenarios and one task with Best decision records, so the score is weak evidence.
+
+## Misses explained
+- S2 (p=0.45, outcome 0): no compaction occurred; sessions were short enough (65 to 153 turns) that Pi never compacted. The prediction was not falsified, only untested.
+- S1 strict: the plugin wanted to step up but policy rule 6 blocked it, so the predicted effect (step-ups) was prevented by a failure that was not predicted (below).
+
+## Failures NOT predicted
+1. Gemini 400 "missing thought_signature" after a model switch (jobs 13-06-34; Best attempt1). Mitigated by policy rule 6, which blocks switching into Google after another provider's tool calls.
+2. Free-tier daily quota: Hydrogen 20 requests/day/project, OpenRouter 50/day, Groq 8000 tokens/minute. Mitigated for A with 5-key rotation and 14 s pacing.
+3. AgentTimeoutError at 3000 s: B and Best on copier (151 and 153 toolUse turns, 0 error stops, reward 0). Nemotron on NVIDIA is slow.
+4. Laptop shutdown killed the first B attempt on copier (no result files).
+5. pyinfra B and Best trials: environment never started (see runs/attempts.log, if logged).

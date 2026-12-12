@@ -1,0 +1,10 @@
+label=A id=copier-org__copier-2646 attempt=1 error_turns=4 exception=none valid=no job=jobs/2026-12-12__14-54-16 reason=google free tier GenerateRequestsPerDayPerProjectPerModel limit 20, 429, run cut off
+label=A id=copier-org__copier-2646 attempt=2 error_turns=0 exception=none valid=yes reward=1 job=2026-12-12__16-36-54 note=5-key rotation, 14s pace, 65 requests
+label=B id=copier-org__copier-2646 attempt=1 error_turns=unknown exception=none valid=no job=jobs/2026-12-12__17-46-28 reason=laptop shut down during the trial, no result files
+label=Best id=copier-org__copier-2646 attempt=1 error_turns=4 exception=none valid=no reward=0 job=jobs/2026-12-12__18-18-29 reason=step-up Nemotron->Hydrogen at turn 17 gave HTTP 400 missing thought_signature, last stop error
+label=B id=copier-org__copier-2646 attempt=1 error_turns=0 exception=yes valid=no reward=0.0 job=2026-12-12__19-54-29 note=AgentTimeoutError after 3000 s with 151 toolUse turns and no error stops
+label=Best id=copier-org__copier-2646 attempt=2 error_turns=0 exception=yes valid=no reward=0.0 job=2026-12-12__20-05-36 note=AgentTimeoutError after 3000 s with 153 toolUse turns and no error stops; thought-signature rule v1.4.0 active
+label=B id=pyinfra-dev__pyinfra-1679_interface attempt=1 error_turns=unknown exception=none valid=no job=2026-12-12__20-55-38 reason=environment never started (docker compose build stalled for 40 min, no container, no agent files)
+label=Best id=pyinfra-dev__pyinfra-1679_interface attempt=1 error_turns=unknown exception=none valid=no job=2026-12-12__21-03-55 reason=environment never started (docker compose build stalled for 40 min, no container, no agent files)
+label=B id=pyinfra-dev__pyinfra-1679_interface attempt=1 error_turns=unknown exception=none valid=no job=2026-12-12__20-55-38 reason=environment never started (docker compose stalled for 40 min, no container, no agent files)
+label=Best id=pyinfra-dev__pyinfra-1679_interface attempt=1 error_turns=unknown exception=none valid=no job=2026-12-12__21-03-55 reason=environment never started (docker compose stalled for 40 min, no container, no agent files)

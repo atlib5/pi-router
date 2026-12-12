@@ -6,3 +6,7 @@ __pycache__/
 node_modules/
 plugin/dist/
 traces/.route_state.json
+jobs/
+debug_runs/
+*.zip
+final-upload*/
