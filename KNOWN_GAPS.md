@@ -7,3 +7,5 @@
 ## Platform finding: switching into Gemini after non-Gemini tool calls
 In Best run jobs/2026-12-12__18-18-29 the step-up Nemotron -> Gemini 4 Hydrogen at turn 17 returned HTTP 400 "Function call is missing a thought_signature". Policy rule 6 (version 1.4.0) now blocks that switch, so Best cannot step up to Hydrogen mid-session on this pool. The plugin does not rewrite the request to add signatures.
 - Confirmed: the pyinfra B and Best trials never started (docker compose stalled about 40 minutes, no container, no agent files); logged in runs/attempts.log. A was not run on pyinfra.
+
+9. **Unpinned Pi Version:** Harbor's Pi adapter installed `@earendil-works/pi-coding-agent` via `@latest` during the container build. The version was not pinned to a specific semver in the adapter, which could lead to non-reproducible environments if a breaking change is pushed to the package.

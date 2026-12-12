@@ -10,3 +10,7 @@ jobs/
 debug_runs/
 *.zip
 final-upload*/
+jobs/
+node_modules/
+traces/pi_session.jsonl
+traces/receipt_sample.txt
